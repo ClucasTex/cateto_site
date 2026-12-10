@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="pt-PT"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex">
+<title>Ativar formulário | CATETO</title>
+<style>body{font-family:system-ui,sans-serif;max-width:560px;margin:60px auto;padding:0 20px;font-size:18px;line-height:1.5}input,button{font:inherit;padding:12px;width:100%;box-sizing:border-box;margin-top:10px}button{background:#FFAD5B;border:0;font-weight:700;cursor:pointer}#out{margin-top:16px}</style></head>
+<body>
+<h1>Ativar o formulário no Gmail</h1>
+<p>Página temporária. Escreva o email do Gmail que deve receber os pedidos e carregue no botão. O email não fica guardado no site.</p>
+<input id="em" type="email" placeholder="o.seu.email@gmail.com" autocomplete="email">
+<button id="go">Pedir ativação</button>
+<p id="out"></p>
+<script>
+document.getElementById('go').onclick=function(){
+  var em=document.getElementById('em').value.trim(), out=document.getElementById('out');
+  if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(em)){out.textContent='Escreva um email válido.';return}
+  out.textContent='A enviar…';
+  fetch('https://formsubmit.co/ajax/'+encodeURIComponent(em),{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},
+    body:JSON.stringify({_subject:'Ativação do formulário do site CATETO',Mensagem:'Pedido de ativação feito a partir do site novo.'})})
+  .then(function(r){return r.json()}).then(function(j){out.textContent='Resposta do FormSubmit: '+(j.message||JSON.stringify(j))+' Veja agora o Gmail.'})
+  .catch(function(){out.textContent='Não foi possível enviar. Tente outra vez daqui a um minuto.'});
+};
+</script>
+</body></html>
