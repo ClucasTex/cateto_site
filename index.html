@@ -232,32 +232,37 @@ form .btn{margin-top:24px;width:100%;justify-content:center}
 .form-note a{color:inherit}
 
 /* ---------- comentários ---------- */
-.reviews{background:var(--olive-deep);color:#fff}
+.reviews{background:var(--paper);color:var(--ink)}
 .rv-head{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,5fr);gap:40px;align-items:end}
-.rv-head .lead{color:#E0DDBE;margin:0}
+.rv-head .lead{color:var(--muted);margin:0}
 @media (max-width:880px){.rv-head{grid-template-columns:1fr;gap:18px}}
 .fact-link{text-decoration:none;display:block}
 .fact-link:hover b{text-decoration:underline}
 .reviews .featured{margin:48px 0 56px;padding:0;max-width:900px}
-.reviews .featured blockquote{margin:0;padding:0;border:0;font-size:clamp(28px,3.8vw,48px);max-width:none;line-height:1.12;color:#fff}
+.reviews .featured blockquote{margin:0;padding:0;border:0;font-size:clamp(28px,3.8vw,48px);max-width:none;line-height:1.12;color:var(--ink)}
 .reviews .featured blockquote::before{content:"“";display:block;font-size:90px;line-height:.6;color:var(--green);margin-bottom:10px}
-.reviews figcaption{margin-top:18px;color:var(--green);font-weight:600}
+.reviews figcaption{margin-top:18px;color:var(--olive-mid);font-weight:600}
 .rv-list{columns:3 300px;column-gap:40px}
 .rv{break-inside:avoid;padding:24px 0;border-top:2px solid var(--green)}
 .rv p{margin:0 0 14px;font-size:17px}
-.rv footer{background:none;color:#B4B08A;padding:0;font-size:15px;display:flex;gap:10px;align-items:baseline;flex-wrap:wrap}
-.rv footer b{color:#fff}
-.rv .lg{font-size:12px;font-weight:700;border:1px solid #6C6838;border-radius:3px;padding:0 6px;color:var(--green)}
+.rv footer{background:none;color:var(--muted);padding:0;font-size:15px;display:flex;gap:10px;align-items:baseline;flex-wrap:wrap}
+.rv footer b{color:var(--ink)}
+.rv .lg{font-size:12px;font-weight:700;border:1px solid #B9B68E;border-radius:3px;padding:0 6px;color:var(--olive-mid)}
 .rv[hidden]{display:none}
-.more{margin-top:24px;font:700 16px "Archivo",sans-serif;background:none;color:#fff;border:2px solid rgba(255,255,255,.6);border-radius:4px;padding:12px 22px;cursor:pointer}
-.more:hover{background:#fff;color:var(--ink)}
-.cform{margin-top:72px;max-width:760px;background:#fff;color:var(--ink);border-radius:6px}
+.more{margin-top:24px;font:700 16px "Archivo",sans-serif;background:none;color:var(--ink);border:2px solid var(--ink);border-radius:4px;padding:12px 22px;cursor:pointer}
+.more:hover{background:var(--ink);color:#fff}
+.rv-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+.rv-actions .more{margin-top:0}
+#c-abrir{background:var(--orange);border-color:var(--orange)}
+#c-abrir:hover{color:var(--ink);filter:brightness(.95)}
+.cform{margin-top:32px;max-width:760px;background:#fff;color:var(--ink);border-radius:6px;border:1px solid #DCDDCB}
 .cform .opt{font-weight:400;color:var(--muted)}
 .cform .btn{width:auto}
 
 footer{background:var(--ink);color:#BDBDAE;font-size:15px;padding:36px 0}
 footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;align-items:center}
 footer .brand b{color:#fff;font-size:20px}
+footer .brand span{color:#C9C59A}
 footer a{color:#E8E6D6}
 footer .legal{margin-top:20px;padding-top:20px;border-top:1px solid rgba(255,255,255,.12);font-size:14px;justify-content:flex-start}
 footer .legal p{margin:0;flex:1;min-width:260px}
@@ -280,8 +285,8 @@ footer .lre{display:inline-block;border:1px solid #E8E6D6;border-radius:4px;padd
       <svg width="28" height="28" viewBox="0 0 28 28" aria-hidden="true"><path d="M3 8h22M3 14h22M3 20h22" stroke="#000" stroke-width="2.4"/></svg>
     </button>
     <nav class="nav" id="nav">
-      <a href="#comentarios">Comentários</a>
       <a href="#servicos">Serviços</a>
+      <a href="#comentarios">Comentários</a>
       <a href="#cateto360">CATETO360</a>
       <a href="#empresa">Empresa</a>
       <a class="btn btn-cli" href="https://cateto360.com/login.php" target="_blank" rel="noopener">Área de clientes</a>
@@ -370,30 +375,6 @@ footer .lre{display:inline-block;border:1px solid #E8E6D6;border-radius:4px;padd
   </div>
 </div>
 
-<section class="reviews" id="comentarios">
-  <div class="wrap">
-    <div class="rv-head"><h2>O que dizem os clientes</h2><p class="lead">Clientes em Portugal e no estrangeiro escrevem sobre o nosso trabalho, em português, inglês e francês.</p></div>
-    <figure class="featured">
-      <blockquote lang="pt">Excelente profissionalismo e elevadíssima competência são as imagens de marca e a melhor forma de enquadrar e distinguir a CATETO.</blockquote>
-      <figcaption>José P. Vieira, Project Manager na Martifer Solar</figcaption>
-    </figure>
-    <div class="rv-list" id="rv-list"></div>
-    <button type="button" class="more" id="rv-more">Ver todos os comentários</button>
-
-    <form id="cform" class="cform" novalidate>
-      <h3>Deixe o seu comentário</h3>
-      <p>O comentário é enviado à CATETO e publicado depois de lido.</p>
-      <div class="row2">
-        <div class="field"><label for="c-nome">Nome</label><input id="c-nome" name="nome" autocomplete="name" required maxlength="80"></div>
-        <div class="field"><label for="c-email">Email <span class="opt">(opcional, não é publicado)</span></label><input id="c-email" name="email" type="email" autocomplete="email" maxlength="120"></div>
-      </div>
-      <div class="field"><label for="c-txt">Comentário</label><textarea id="c-txt" name="texto" required maxlength="1500"></textarea></div>
-      <button class="btn" type="submit">Enviar comentário</button>
-      <p class="form-msg" id="c-out" role="status"></p>
-    </form>
-  </div>
-</section>
-
 <section id="servicos">
   <div class="wrap split">
     <div class="side">
@@ -456,6 +437,32 @@ footer .lre{display:inline-block;border:1px solid #E8E6D6;border-radius:4px;padd
       <li><h3>Gabinete</h3><p>Processamos os dados, desenhamos e calculamos áreas, perfis e volumes.</p></li>
       <li><h3>Entrega</h3><p>Recebe as peças desenhadas e escritas, prontas para o projeto ou para a obra.</p></li>
     </ol>
+  </div>
+</section>
+
+<section class="reviews" id="comentarios">
+  <div class="wrap">
+    <div class="rv-head"><h2>O que dizem os clientes</h2><p class="lead">Clientes em Portugal e no estrangeiro escrevem sobre o nosso trabalho, em português, inglês e francês.</p></div>
+    <figure class="featured">
+      <blockquote lang="pt">Excelente profissionalismo e elevadíssima competência são as imagens de marca e a melhor forma de enquadrar e distinguir a CATETO.</blockquote>
+      <figcaption>José P. Vieira, Project Manager na Martifer Solar</figcaption>
+    </figure>
+    <div class="rv-list" id="rv-list"></div>
+    <div class="rv-actions">
+      <button type="button" class="more" id="rv-more">Ver todos os comentários</button>
+      <button type="button" class="more" id="c-abrir" aria-expanded="false" aria-controls="cform">Deixar um comentário</button>
+    </div>
+    <form id="cform" class="cform" novalidate hidden>
+      <h3>Deixe o seu comentário</h3>
+      <p>O comentário é enviado à CATETO e publicado depois de lido.</p>
+      <div class="row2">
+        <div class="field"><label for="c-nome">Nome</label><input id="c-nome" name="nome" autocomplete="name" required maxlength="80"></div>
+        <div class="field"><label for="c-email">Email <span class="opt">(opcional, não é publicado)</span></label><input id="c-email" name="email" type="email" autocomplete="email" maxlength="120"></div>
+      </div>
+      <div class="field"><label for="c-txt">Comentário</label><textarea id="c-txt" name="texto" required maxlength="1500"></textarea></div>
+      <button class="btn" type="submit">Enviar comentário</button>
+      <p class="form-msg" id="c-out" role="status"></p>
+    </form>
   </div>
 </section>
 
@@ -577,7 +584,7 @@ footer .lre{display:inline-block;border:1px solid #E8E6D6;border-radius:4px;padd
 
 <footer>
   <div class="wrap">
-    <span class="brand"><b>CATETO</b></span>
+    <span class="brand"><svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true"><path d="M3 31 V3 L31 31 Z" fill="#A6CD24"/><path d="M3 31 V3" stroke="#837B30" stroke-width="4"/><path d="M3 31 H31" stroke="#FFAD5B" stroke-width="4"/><rect x="3" y="24" width="7" height="7" fill="none" stroke="#fff" stroke-width="1.6"/></svg><b>CATETO</b><span>Topografia</span></span>
     <span>© 2026 CATETO, Carlos Teixeira Topografia. NIF 508 009 189. Tavira, Portugal.</span>
     <span><a href="#topview">Software TOPVIEW</a> &nbsp; <a href="https://cateto360.com/login.php" target="_blank" rel="noopener">Área de clientes</a> &nbsp; <a href="privacidade.html">Política de privacidade</a></span>
   </div>

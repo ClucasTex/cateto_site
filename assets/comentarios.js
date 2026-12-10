@@ -20,7 +20,7 @@
     ["Manuel L. Esquível", "2015-12-14", "en", "In both times I was pleased with the work of Topographer Carlos Teixeira. He has provided me with good and reliable results in accordance with the predefined objectives. I thus recommend the work of Topographer Carlos Teixeira."]
   ];
   var LG = { en: "EN", pt: "PT", fr: "FR" };
-  var SHOW = 9;
+  var SHOW = 3;
   var list = document.getElementById("rv-list"), more = document.getElementById("rv-more");
   if (!list) return;
 
@@ -51,8 +51,13 @@
     more.hidden = true;
   });
 
-  // formulário de comentário
+  // formulário de comentário, escondido atrás do botão "Deixar um comentário"
   var form = document.getElementById("cform"), out = document.getElementById("c-out");
+  var abrir = document.getElementById("c-abrir");
+  abrir.addEventListener("click", function () {
+    form.hidden = false; abrir.hidden = true; abrir.setAttribute("aria-expanded", "true");
+    form.nome.focus();
+  });
   form.addEventListener("submit", function (e) {
     e.preventDefault();
     var nome = form.nome.value.trim(), texto = form.texto.value.trim(), email = form.email.value.trim();
