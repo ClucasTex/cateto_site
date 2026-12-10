@@ -20,6 +20,17 @@
     ["Manuel L. Esquível", "2015-12-14", "en", "In both times I was pleased with the work of Topographer Carlos Teixeira. He has provided me with good and reliable results in accordance with the predefined objectives. I thus recommend the work of Topographer Carlos Teixeira."]
   ];
   var LG = { en: "EN", pt: "PT", fr: "FR" };
+  var EN = (document.documentElement.lang || "").slice(0, 2) === "en";
+  var T = EN ? {
+    todos: "See all reviews", nome: "Please enter your name.", curto: "Please write your review (at least 10 characters).",
+    aEnviar: "Sending…", ok: "Thank you! Your review has been sent and will be published once we have read it.",
+    falhou: "Sending failed.", porEmail: "Email it to us", assunto: "[EN] Comentário para o site da CATETO"
+  } : {
+    todos: "Ver todos os comentários", nome: "Escreva o seu nome.", curto: "Escreva o comentário (pelo menos 10 caracteres).",
+    aEnviar: "A enviar…", ok: "Obrigado! O comentário foi enviado e será publicado depois de lido.",
+    falhou: "Não foi possível enviar.", porEmail: "Envie-o por email", assunto: "Comentário para o site da CATETO"
+  };
+  // na versão inglesa, os comentários em inglês aparecem primeiro (ver render)
   var SHOW = 3;
   var list = document.getElementById("rv-list"), more = document.getElementById("rv-more");
   if (!list) return;
@@ -39,10 +50,13 @@
     return a;
   }
   function render(rows) {
-    rows.sort(function (a, b) { return a[1] < b[1] ? 1 : -1; });
+    rows.sort(function (a, b) {
+      if (EN && (a[2] === "en") !== (b[2] === "en")) return a[2] === "en" ? -1 : 1;
+      return a[1] < b[1] ? 1 : -1;
+    });
     list.innerHTML = "";
     rows.forEach(function (r, i) { list.appendChild(el(r[0], r[1], r[2], r[3], i)); });
-    more.textContent = "Ver todos os comentários";
+    more.textContent = T.todos;
     more.hidden = rows.length <= SHOW;
   }
   render(BASE.slice());
@@ -62,17 +76,17 @@
     e.preventDefault();
     var nome = form.nome.value.trim(), texto = form.texto.value.trim(), email = form.email.value.trim();
     out.className = "form-msg err";
-    if (!nome) { out.textContent = "Escreva o seu nome."; form.nome.focus(); return; }
-    if (texto.length < 10) { out.textContent = "Escreva o comentário (pelo menos 10 caracteres)."; form.texto.focus(); return; }
+    if (!nome) { out.textContent = T.nome; form.nome.focus(); return; }
+    if (texto.length < 10) { out.textContent = T.curto; form.texto.focus(); return; }
     var btn = form.querySelector("button");
-    btn.disabled = true; out.className = "form-msg"; out.textContent = "A enviar…";
-    catetoEnviar("Comentário para o site da CATETO", { Nome: nome, Email: email, "Comentário": texto }).then(function () {
+    btn.disabled = true; out.className = "form-msg"; out.textContent = T.aEnviar;
+    catetoEnviar(T.assunto, { Nome: nome, Email: email, "Comentário": texto }).then(function () {
       form.reset();
-      out.textContent = "Obrigado! O comentário foi enviado e será publicado depois de lido.";
+      out.textContent = T.ok;
     }).catch(function () {
       var corpo = "Nome: " + nome + (email ? "\nEmail: " + email : "") + "\n\n" + texto;
       out.className = "form-msg err";
-      out.innerHTML = 'Não foi possível enviar. <a href="mailto:ct@cateto.pt?subject=' + encodeURIComponent("Comentário para o site da CATETO") + '&amp;body=' + encodeURIComponent(corpo) + '">Envie-o por email</a>.';
+      out.innerHTML = T.falhou + ' <a href="mailto:ct@cateto.pt?subject=' + encodeURIComponent(T.assunto) + '&amp;body=' + encodeURIComponent(corpo) + '">' + T.porEmail + '</a>.';
     }).then(function () { btn.disabled = false; });
   });
 
