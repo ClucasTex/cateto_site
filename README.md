@@ -18,7 +18,7 @@ O formulário "Deixe o seu comentário" envia o comentário diretamente para ct@
 
 ## Formulários (orçamento e comentários)
 
-Os dois formulários enviam diretamente para o email em `EMAIL` (`assets/config.js`) através do FormSubmit (formsubmit.co), sem conta. No primeiro envio o FormSubmit manda um email de ativação para ct@cateto.pt: é preciso carregar no botão desse email uma vez. O pedido de orçamento também pode seguir pelo WhatsApp.
+Os dois formulários enviam diretamente para o email em `EMAIL` (`assets/config.js`) através do FormSubmit (formsubmit.co), sem conta. No primeiro envio o FormSubmit manda um email de ativação para ct@cateto.pt: é preciso carregar no botão desse email uma vez.
 
 ## Página legal
 

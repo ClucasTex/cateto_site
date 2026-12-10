@@ -570,7 +570,6 @@ footer .lre{display:inline-block;border:1px solid #E8E6D6;border-radius:4px;padd
       <p class="form-note">Os dados servem só para responder ao seu pedido. Veja a <a href="privacidade.html">política de privacidade</a>.</p>
       <button class="btn" type="submit">Enviar pedido</button>
       <p class="form-msg" id="f-out" role="status"></p>
-      <p class="form-note">Prefere WhatsApp? <a href="#" id="f-wa">Enviar o pedido pelo WhatsApp</a>.</p>
     </form>
   </div>
 </section>
@@ -673,15 +672,10 @@ footer .lre{display:inline-block;border:1px solid #E8E6D6;border-radius:4px;padd
   // pré-selecionar serviço
   document.querySelectorAll('[data-servico]').forEach(function(a){a.addEventListener('click',function(){document.getElementById('f-serv').value=a.dataset.servico})});
 
-  // formulário de orçamento → email (FormSubmit), com alternativa por WhatsApp
+  // formulário de orçamento → email (FormSubmit)
   var orc=document.getElementById('orc'), out=document.getElementById('f-out');
   function texto(f){return 'Pedido de orçamento, CATETO\nNome: '+f.nome.value+(f.tel.value?'\nTelefone: '+f.tel.value:'')+(f.email.value?'\nEmail: '+f.email.value:'')+(f.loc.value?'\nLocalidade: '+f.loc.value:'')+'\nServiço: '+f.serv.value+(f.msg.value?'\n\n'+f.msg.value:'')}
-  function waUrl(){return 'https://wa.me/351962604606?text='+encodeURIComponent(texto(orc))}
-  document.getElementById('f-wa').addEventListener('click',function(e){
-    e.preventDefault();
-    if(!orc.nome.value.trim()){out.textContent='Escreva o seu nome para podermos responder.';out.className='form-msg err';orc.nome.focus();return}
-    window.open(waUrl(),'_blank','noopener');
-  });
+  function mailUrl(){return 'mailto:ct@cateto.pt?subject='+encodeURIComponent('Pedido de orçamento')+'&body='+encodeURIComponent(texto(orc))}
   orc.addEventListener('submit',function(e){
     e.preventDefault();
     var f=orc;
@@ -698,7 +692,7 @@ footer .lre{display:inline-block;border:1px solid #E8E6D6;border-radius:4px;padd
       f.reset(); out.textContent='Obrigado! Recebemos o seu pedido e respondemos em breve.';
     }).catch(function(){
       out.className='form-msg err';
-      out.innerHTML='Não foi possível enviar. Ligue para o 962 604 606 ou <a href="'+waUrl()+'" target="_blank" rel="noopener">envie pelo WhatsApp</a>.';
+      out.innerHTML='Não foi possível enviar. <a href="'+mailUrl()+'">Envie o pedido por email</a> para ct@cateto.pt.';
     }).then(function(){btn.disabled=false});
   });
 })();
