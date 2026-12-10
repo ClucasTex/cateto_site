@@ -23,6 +23,8 @@
   "email": "ct@cateto.pt",
   "telephone": "+351962604606",
   "foundingDate": "2007",
+  "vatID": "PT508009189",
+  "openingHoursSpecification": [{"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"], "opens": "08:00", "closes": "18:00"}],
   "address": {
     "@type": "PostalAddress",
     "streetAddress": "Rua D. Marcelino Franco, 48, 2.º Esq.",
@@ -86,6 +88,10 @@ section{padding:clamp(72px,10vw,128px) 0}
 .btn:hover{background:#ff9e3d;border-color:#ff9e3d}
 .btn.ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.55)}
 .btn.ghost:hover{border-color:#fff;background:rgba(255,255,255,.08)}
+.btn-cli{background:var(--ink);color:#fff;border-color:var(--ink)}
+.btn-cli:hover{background:var(--olive-deep);border-color:var(--olive-deep)}
+.nav .btn-cli{margin-right:-14px}
+.c360 .btn-cli{margin-top:20px;background:var(--green);color:var(--ink);border-color:var(--green)}
 @media (max-width:880px){
   .menu-btn{display:block}
   .nav{display:none;position:absolute;top:68px;left:0;right:0;background:#fff;flex-direction:column;align-items:flex-start;gap:0;padding:8px var(--pad) 20px;border-bottom:1px solid var(--line)}
@@ -278,7 +284,7 @@ footer .lre{display:inline-block;border:1px solid #E8E6D6;border-radius:4px;padd
       <a href="#servicos">Serviços</a>
       <a href="#cateto360">CATETO360</a>
       <a href="#empresa">Empresa</a>
-      <a href="https://cateto360.com/login.php" target="_blank" rel="noopener">Área de clientes</a>
+      <a class="btn btn-cli" href="https://cateto360.com/login.php" target="_blank" rel="noopener">Área de clientes</a>
       <a class="btn" href="#contactos">Pedir orçamento</a>
     </nav>
   </div>
@@ -483,6 +489,8 @@ footer .lre{display:inline-block;border:1px solid #E8E6D6;border-radius:4px;padd
         <li><h3>Panorâmicas completas</h3><p>Interior e exterior juntos, para uma visão global do imóvel.</p></li>
       </ul>
       <p class="note">Tudo é entregue num único link.</p>
+      <p class="note">Já é cliente? Os seus ficheiros e tours estão na área de clientes.</p>
+      <a class="btn btn-cli" href="https://cateto360.com/login.php" target="_blank" rel="noopener">Entrar na área de clientes</a>
     </div>
   </div>
 </section>
@@ -534,6 +542,7 @@ footer .lre{display:inline-block;border:1px solid #E8E6D6;border-radius:4px;padd
       </ul>
       <p class="addr"><a href="mailto:ct@cateto.pt" style="font-size:22px;font-weight:700;text-decoration:none">ct@cateto.pt</a></p>
       <p class="addr">Rua D. Marcelino Franco, 48, 2.º Esq.<br>8800-347 Tavira, Algarve<br><a href="https://www.google.com/maps/search/?api=1&amp;query=Rua+D.+Marcelino+Franco+48+8800-347+Tavira">Abrir no mapa</a></p>
+      <p class="addr"><strong>Horário</strong><br>Segunda a sexta, das 8h00 às 18h00<br>Sábado e domingo, encerrado</p>
     </div>
     <form id="orc" novalidate>
       <h3>Pedido de orçamento</h3>
@@ -570,7 +579,7 @@ footer .lre{display:inline-block;border:1px solid #E8E6D6;border-radius:4px;padd
 <footer>
   <div class="wrap">
     <span class="brand"><b>CATETO</b></span>
-    <span>© 2026 CATETO, Carlos Teixeira Topografia. Tavira, Portugal.</span>
+    <span>© 2026 CATETO, Carlos Teixeira Topografia. NIF 508 009 189. Tavira, Portugal.</span>
     <span><a href="#topview">Software TOPVIEW</a> &nbsp; <a href="https://cateto360.com/login.php" target="_blank" rel="noopener">Área de clientes</a> &nbsp; <a href="privacidade.html">Política de privacidade</a></span>
   </div>
   <div class="wrap legal">
