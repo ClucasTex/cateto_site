@@ -1,7 +1,8 @@
 // Configuração do site CATETO
 window.CATETO = {
-  // Email que recebe os pedidos de orçamento e os comentários enviados pelo site.
-  EMAIL: "ct@cateto.pt",
+  // Código do FormSubmit que entrega os pedidos de orçamento e os comentários no Gmail da CATETO.
+  // Ao mudar para www.cateto.pt é preciso voltar a ativar o FormSubmit para esse domínio.
+  EMAIL: "c073192bb2c9b9ce40ea7cf6d7747379",
 
   // Tour virtual (pasta do Panotour com o ficheiro fundo.html) que roda no fundo da secção CATETO360.
   // Deixe "" para usar só a panorâmica abaixo.

@@ -18,7 +18,7 @@ O formulário "Deixe o seu comentário" envia o comentário diretamente para ct@
 
 ## Formulários (orçamento e comentários)
 
-Os dois formulários enviam diretamente para o email em `EMAIL` (`assets/config.js`) através do FormSubmit (formsubmit.co), sem conta. No primeiro envio o FormSubmit manda um email de ativação para ct@cateto.pt: é preciso carregar no botão desse email uma vez.
+Os dois formulários enviam através do FormSubmit (formsubmit.co), sem conta, para o Gmail da CATETO. `EMAIL` em `assets/config.js` tem o código do FormSubmit em vez do endereço, para o endereço não ficar visível. O FormSubmit ativa-se por domínio: ao passar para www.cateto.pt, o primeiro envio volta a pedir ativação por email.
 
 ## Página legal
 
