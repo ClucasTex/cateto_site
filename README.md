@@ -14,7 +14,15 @@ O botão "Área de clientes" abre a área que já existe em https://cateto360.co
 
 ## 2. Comentários
 
-O formulário "Deixe o seu comentário" abre o programa de email do visitante com a mensagem para ct@cateto.pt. Para publicar um comentário novo, acrescente uma linha à lista `BASE` em `assets/comentarios.js` (nome, data AAAA-MM-DD, língua pt/en/fr, texto).
+O formulário "Deixe o seu comentário" envia o comentário diretamente para ct@cateto.pt. Para publicar um comentário novo, acrescente uma linha à lista `BASE` em `assets/comentarios.js` (nome, data AAAA-MM-DD, língua pt/en/fr, texto).
+
+## Formulários (orçamento e comentários)
+
+Os dois formulários enviam diretamente para o email em `EMAIL` (`assets/config.js`) através do FormSubmit (formsubmit.co), sem conta. No primeiro envio o FormSubmit manda um email de ativação para ct@cateto.pt: é preciso carregar no botão desse email uma vez. O pedido de orçamento também pode seguir pelo WhatsApp.
+
+## Página legal
+
+`privacidade.html` tem a política de privacidade. O rodapé tem o Livro de Reclamações e a informação sobre resolução alternativa de litígios.
 
 ## 3. Tour virtual no fundo da secção CATETO360
 
@@ -24,7 +32,7 @@ A secção CATETO360 mostra por trás do texto o tour `tour/principal/` (Estiram
 - Para trocar de tour: copie a pasta `indexdata` do novo tour para `tour/<nome>/`, copie também o `fundo.html` para lá e mude `TOUR` em `assets/config.js`. O fundo começa na primeira vista definida no Panotour.
 - A velocidade de rotação muda-se em `VELOCIDADE`, no `fundo.html`.
 - O tour serve só de fundo e não se pode abrir à parte. Para isso, copie para `tour/principal/` apenas a pasta `indexdata` do Panotour, **sem** o `index.html` dele.
-- Se não houver tour, o site usa a panorâmica `assets/360.jpg`.
+- Se não houver tour, o site usa a panorâmica `assets/360.jpg`. No telemóvel e com ligações lentas usa sempre essa panorâmica, que é muito mais leve.
 
 ## 4. Publicar no GitHub Pages
 

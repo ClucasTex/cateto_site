@@ -59,10 +59,16 @@
     out.className = "form-msg err";
     if (!nome) { out.textContent = "Escreva o seu nome."; form.nome.focus(); return; }
     if (texto.length < 10) { out.textContent = "Escreva o comentário (pelo menos 10 caracteres)."; form.texto.focus(); return; }
-    var corpo = "Nome: " + nome + (email ? "\nEmail: " + email : "") + "\n\n" + texto;
-    location.href = "mailto:ct@cateto.pt?subject=" + encodeURIComponent("Comentário para o site da CATETO") + "&body=" + encodeURIComponent(corpo);
-    out.className = "form-msg";
-    out.innerHTML = 'Abriu-se o seu programa de email com o comentário. Se não abriu, envie-o para <a href="mailto:ct@cateto.pt">ct@cateto.pt</a>.';
+    var btn = form.querySelector("button");
+    btn.disabled = true; out.className = "form-msg"; out.textContent = "A enviar…";
+    catetoEnviar("Comentário para o site da CATETO", { Nome: nome, Email: email, "Comentário": texto }).then(function () {
+      form.reset();
+      out.textContent = "Obrigado! O comentário foi enviado e será publicado depois de lido.";
+    }).catch(function () {
+      var corpo = "Nome: " + nome + (email ? "\nEmail: " + email : "") + "\n\n" + texto;
+      out.className = "form-msg err";
+      out.innerHTML = 'Não foi possível enviar. <a href="mailto:ct@cateto.pt?subject=' + encodeURIComponent("Comentário para o site da CATETO") + '&amp;body=' + encodeURIComponent(corpo) + '">Envie-o por email</a>.';
+    }).then(function () { btn.disabled = false; });
   });
 
 })();

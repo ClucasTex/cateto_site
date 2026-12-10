@@ -3,11 +3,42 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>CATETO Topografia</title>
+<title>CATETO Topografia em Tavira, Algarve | Levantamentos topográficos e tours 360°</title>
 <meta name="description" content="CATETO Topografia, Tavira. Levantamentos topográficos, apoio topográfico e fiscalização de obras, trabalhos GPS, levantamentos arquitetónicos e tours virtuais 360°. Desde 2007.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,300..900&display=swap" rel="stylesheet">
+<meta property="og:type" content="website">
+<meta property="og:title" content="CATETO Topografia em Tavira, Algarve">
+<meta property="og:description" content="Levantamentos topográficos, apoio e fiscalização de obras, levantamentos arquitetónicos e tours virtuais 360° no Algarve.">
+<meta property="og:locale" content="pt_PT">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ProfessionalService",
+  "name": "CATETO Topografia",
+  "legalName": "CATETO, Carlos Teixeira Topografia",
+  "description": "Levantamentos topográficos, apoio topográfico e fiscalização de obras, trabalhos GPS, levantamentos arquitetónicos e tours virtuais 360° no Algarve.",
+  "url": "https://www.cateto.pt/",
+  "email": "ct@cateto.pt",
+  "telephone": "+351962604606",
+  "foundingDate": "2007",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Rua D. Marcelino Franco, 48, 2.º Esq.",
+    "postalCode": "8800-347",
+    "addressLocality": "Tavira",
+    "addressRegion": "Faro",
+    "addressCountry": "PT"
+  },
+  "areaServed": [{"@type": "AdministrativeArea", "name": "Algarve"}, {"@type": "Country", "name": "Portugal"}],
+  "contactPoint": [
+    {"@type": "ContactPoint", "telephone": "+351962604606", "contactType": "customer service", "availableLanguage": ["pt", "en", "fr"]},
+    {"@type": "ContactPoint", "telephone": "+351281322524", "contactType": "customer service"}
+  ],
+  "knowsAbout": ["Levantamentos topográficos", "Fiscalização de obras", "Implantação de obra", "Levantamentos arquitetónicos", "Tours virtuais 360°"]
+}
+</script>
 <link rel="stylesheet" href="assets/vendor/pannellum.css">
 <style>
 :root{
@@ -170,6 +201,7 @@ blockquote cite{display:block;font-size:16px;font-style:normal;font-weight:500;c
 .contact{background:var(--olive-deep);color:#fff}
 .contact .lead{color:#E0DDBE}
 .contact .split{grid-template-columns:minmax(0,5fr) minmax(0,6fr)}
+@media (max-width:880px){.contact .split{grid-template-columns:1fr}}
 .phones{margin:36px 0 0;padding:0;list-style:none}
 .phones li{padding:14px 0;border-top:1px solid rgba(255,255,255,.18)}
 .phones a{font-size:clamp(24px,2.6vw,30px);font-weight:750;font-variation-settings:"wdth" 115;text-decoration:none;font-variant-numeric:tabular-nums}
@@ -190,6 +222,8 @@ form > p{color:var(--muted);font-size:16px}
 form .btn{margin-top:24px;width:100%;justify-content:center}
 .form-msg{font-size:15px;margin-top:14px;color:var(--muted);min-height:1.5em}
 .form-msg.err{color:#A12A00;font-weight:600}
+.form-note{font-size:14px;color:var(--muted);margin-top:12px}
+.form-note a{color:inherit}
 
 /* ---------- comentários ---------- */
 .reviews{background:var(--olive-deep);color:#fff}
@@ -218,6 +252,10 @@ form .btn{margin-top:24px;width:100%;justify-content:center}
 footer{background:var(--ink);color:#BDBDAE;font-size:15px;padding:36px 0}
 footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;align-items:center}
 footer .brand b{color:#fff;font-size:20px}
+footer a{color:#E8E6D6}
+footer .legal{margin-top:20px;padding-top:20px;border-top:1px solid rgba(255,255,255,.12);font-size:14px;justify-content:flex-start}
+footer .legal p{margin:0;flex:1;min-width:260px}
+footer .lre{display:inline-block;border:1px solid #E8E6D6;border-radius:4px;padding:8px 14px;font-weight:700;text-decoration:none;white-space:nowrap}
 
 @media (prefers-reduced-motion:reduce){
   .map .draw{animation:none;stroke-dashoffset:0}
@@ -338,7 +376,7 @@ footer .brand b{color:#fff;font-size:20px}
 
     <form id="cform" class="cform" novalidate>
       <h3>Deixe o seu comentário</h3>
-      <p>O comentário segue por email para a CATETO e é publicado depois de lido.</p>
+      <p>O comentário é enviado à CATETO e publicado depois de lido.</p>
       <div class="row2">
         <div class="field"><label for="c-nome">Nome</label><input id="c-nome" name="nome" autocomplete="name" required maxlength="80"></div>
         <div class="field"><label for="c-email">Email <span class="opt">(opcional, não é publicado)</span></label><input id="c-email" name="email" type="email" autocomplete="email" maxlength="120"></div>
@@ -499,11 +537,12 @@ footer .brand b{color:#fff;font-size:20px}
     </div>
     <form id="orc" novalidate>
       <h3>Pedido de orçamento</h3>
-      <p>O pedido abre no WhatsApp, já escrito, para enviar para o 962 604 606.</p>
+      <p>O pedido é enviado diretamente para a CATETO. Respondemos por email ou telefone.</p>
       <div class="row2">
         <div class="field"><label for="f-nome">Nome</label><input id="f-nome" name="nome" autocomplete="name" required></div>
         <div class="field"><label for="f-tel">Telefone</label><input id="f-tel" name="tel" type="tel" autocomplete="tel"></div>
       </div>
+      <div class="field"><label for="f-email">Email</label><input id="f-email" name="email" type="email" autocomplete="email" maxlength="120"></div>
       <div class="row2">
         <div class="field"><label for="f-loc">Localidade do terreno</label><input id="f-loc" name="loc"></div>
         <div class="field"><label for="f-serv">Serviço</label>
@@ -519,8 +558,10 @@ footer .brand b{color:#fff;font-size:20px}
         </div>
       </div>
       <div class="field"><label for="f-msg">Descrição</label><textarea id="f-msg" name="msg" placeholder="Ex.: levantamento de um terreno com 2000 m² para licenciamento"></textarea></div>
-      <button class="btn" type="submit">Enviar pedido por WhatsApp</button>
+      <p class="form-note">Os dados servem só para responder ao seu pedido. Veja a <a href="privacidade.html">política de privacidade</a>.</p>
+      <button class="btn" type="submit">Enviar pedido</button>
       <p class="form-msg" id="f-out" role="status"></p>
+      <p class="form-note">Prefere WhatsApp? <a href="#" id="f-wa">Enviar o pedido pelo WhatsApp</a>.</p>
     </form>
   </div>
 </section>
@@ -530,11 +571,16 @@ footer .brand b{color:#fff;font-size:20px}
   <div class="wrap">
     <span class="brand"><b>CATETO</b></span>
     <span>© 2026 CATETO, Carlos Teixeira Topografia. Tavira, Portugal.</span>
-    <span><a href="#topview">Software TOPVIEW</a> &nbsp; <a href="https://cateto360.com/login.php" target="_blank" rel="noopener">Área de clientes</a></span>
+    <span><a href="#topview">Software TOPVIEW</a> &nbsp; <a href="https://cateto360.com/login.php" target="_blank" rel="noopener">Área de clientes</a> &nbsp; <a href="privacidade.html">Política de privacidade</a></span>
+  </div>
+  <div class="wrap legal">
+    <a class="lre" href="https://www.livroreclamacoes.pt/" target="_blank" rel="noopener">Livro de Reclamações</a>
+    <p>Em caso de litígio de consumo, o consumidor pode recorrer ao <a href="https://www.consumoalgarve.pt/" target="_blank" rel="noopener">Centro de Arbitragem de Conflitos de Consumo do Algarve</a> (Faro). Mais informação no <a href="https://www.consumidor.gov.pt/" target="_blank" rel="noopener">Portal do Consumidor</a>.</p>
   </div>
 </footer>
 
 <script src="assets/config.js"></script>
+<script src="assets/enviar.js"></script>
 <script src="assets/comentarios.js"></script>
 <script src="assets/vendor/pannellum.js"></script>
 <script>
@@ -606,8 +652,11 @@ footer .brand b{color:#fff;font-size:20px}
       f.addEventListener('load',function(){setTimeout(mostrar,4000)});
       bg.appendChild(f);
     }
+    // no telemóvel ou com ligação lenta usa só a panorâmica (cerca de 0,5 MB) em vez do tour
+    var cn=navigator.connection||{};
+    var leve=(window.matchMedia&&matchMedia('(max-width:880px)').matches)||cn.saveData||/(^|-)2g|3g/.test(cn.effectiveType||'');
     quandoPerto(function(){
-      if(!C.TOUR){imagem();return}
+      if(!C.TOUR||leve){imagem();return}
       existe(C.TOUR+'fundo.html').then(function(ok){if(ok)tour();else imagem()});
     });
   })();
@@ -615,16 +664,33 @@ footer .brand b{color:#fff;font-size:20px}
   // pré-selecionar serviço
   document.querySelectorAll('[data-servico]').forEach(function(a){a.addEventListener('click',function(){document.getElementById('f-serv').value=a.dataset.servico})});
 
-  // formulário → WhatsApp
-  document.getElementById('orc').addEventListener('submit',function(e){
+  // formulário de orçamento → email (FormSubmit), com alternativa por WhatsApp
+  var orc=document.getElementById('orc'), out=document.getElementById('f-out');
+  function texto(f){return 'Pedido de orçamento, CATETO\nNome: '+f.nome.value+(f.tel.value?'\nTelefone: '+f.tel.value:'')+(f.email.value?'\nEmail: '+f.email.value:'')+(f.loc.value?'\nLocalidade: '+f.loc.value:'')+'\nServiço: '+f.serv.value+(f.msg.value?'\n\n'+f.msg.value:'')}
+  function waUrl(){return 'https://wa.me/351962604606?text='+encodeURIComponent(texto(orc))}
+  document.getElementById('f-wa').addEventListener('click',function(e){
     e.preventDefault();
-    var f=e.target, out=document.getElementById('f-out');
-    if(!f.nome.value.trim()){out.textContent='Escreva o seu nome para podermos responder.';out.className='form-msg err';f.nome.focus();return}
-    var t='Pedido de orçamento, CATETO\nNome: '+f.nome.value+(f.tel.value?'\nTelefone: '+f.tel.value:'')+(f.loc.value?'\nLocalidade: '+f.loc.value:'')+'\nServiço: '+f.serv.value+(f.msg.value?'\n\n'+f.msg.value:'');
-    var url='https://wa.me/351962604606?text='+encodeURIComponent(t);
-    out.className='form-msg';
-    out.innerHTML='Se o WhatsApp não abrir, <a href="'+url+'" target="_blank" rel="noopener">toque aqui</a> ou ligue para o 962 604 606.';
-    window.open(url,'_blank','noopener');
+    if(!orc.nome.value.trim()){out.textContent='Escreva o seu nome para podermos responder.';out.className='form-msg err';orc.nome.focus();return}
+    window.open(waUrl(),'_blank','noopener');
+  });
+  orc.addEventListener('submit',function(e){
+    e.preventDefault();
+    var f=orc;
+    out.className='form-msg err';
+    if(!f.nome.value.trim()){out.textContent='Escreva o seu nome para podermos responder.';f.nome.focus();return}
+    if(!f.tel.value.trim()&&!f.email.value.trim()){out.textContent='Indique um telefone ou um email para lhe respondermos.';f.tel.focus();return}
+    if(f.email.value&&!f.email.checkValidity()){out.textContent='O email não parece estar correto.';f.email.focus();return}
+    var btn=f.querySelector('button[type=submit]'); btn.disabled=true;
+    out.className='form-msg'; out.textContent='A enviar…';
+    catetoEnviar('Pedido de orçamento: '+f.serv.value+(f.loc.value?' em '+f.loc.value:''),{
+      Nome:f.nome.value.trim(), Telefone:f.tel.value.trim(), Email:f.email.value.trim(),
+      Localidade:f.loc.value.trim(), 'Serviço':f.serv.value, 'Descrição':f.msg.value.trim()
+    }).then(function(){
+      f.reset(); out.textContent='Obrigado! Recebemos o seu pedido e respondemos em breve.';
+    }).catch(function(){
+      out.className='form-msg err';
+      out.innerHTML='Não foi possível enviar. Ligue para o 962 604 606 ou <a href="'+waUrl()+'" target="_blank" rel="noopener">envie pelo WhatsApp</a>.';
+    }).then(function(){btn.disabled=false});
   });
 })();
 </script>
