@@ -1,0 +1,122 @@
+/* Versão sóbria do site CATETO: carrega-se por cima do estilo principal.
+   Cores contidas, menos contraste, tipografia mais leve, sem animações. */
+:root{
+  --ink:#1E1F1C;
+  --paper:#FFFFFF;
+  --mist:#F6F6F3;
+  --line:#E3E3DE;
+  --olive:#5F6B4A;
+  --olive-deep:#2A2C27;
+  --olive-mid:#5F6B4A;
+  --green:#5F6B4A;
+  --orange:#1E1F1C;
+  --muted:#5E605A;
+}
+body{font-size:17px;line-height:1.65}
+:focus-visible{outline-color:#5F6B4A}
+h1,h2,h3{font-variation-settings:"wdth" 100;letter-spacing:-.005em;line-height:1.15}
+h2{font-size:clamp(28px,3.4vw,40px);font-weight:600}
+h3{font-size:19px;font-weight:600;font-variation-settings:"wdth" 100}
+.lead{font-size:clamp(17px,1.4vw,19px)}
+section{padding:clamp(64px,8vw,112px) 0}
+
+/* cabeçalho */
+.top{background:rgba(255,255,255,.97)}
+.brand b{font-size:21px;font-weight:700;font-variation-settings:"wdth" 110;letter-spacing:.04em}
+.nav a{font-size:15px;font-weight:500;color:#3A3B37}
+.nav a:hover{color:var(--ink)}
+.btn{font-weight:600;font-size:15px;padding:12px 22px;border-radius:2px;background:var(--ink);color:#fff;border:1px solid var(--ink)}
+.btn:hover{background:#000;border-color:#000}
+.nav .btn{padding:9px 16px}
+.btn-cli,.nav .btn-cli{background:transparent;color:var(--ink);border-color:#BDBDB6}
+.btn-cli:hover{background:var(--mist);border-color:var(--ink)}
+.btn.ghost{color:var(--ink);border-color:#BDBDB6;background:transparent}
+.btn.ghost:hover{background:var(--mist);border-color:var(--ink)}
+.langs{border-width:1px;border-color:#BDBDB6;border-radius:2px}
+.langs a{font-weight:600;font-size:13px;padding:5px 7px;color:#3A3B37}
+.langs a+a{border-left:1px solid #BDBDB6}
+.langs a[aria-current]{background:var(--ink);color:#fff}
+
+/* abertura: clara, curvas de nível discretas, sem leitor de coordenadas */
+.hero{background:var(--mist);color:var(--ink);min-height:min(72vh,640px);cursor:default}
+.map .c{stroke:#CFD1C6;stroke-width:1;opacity:1}
+.map .ci{stroke:#B9BCAE;stroke-width:1.4}
+.map .draw{animation:none;stroke-dashoffset:0}
+.map .cota{fill:#9A9C92;font-weight:500;font-size:13px}
+.map .vg{stroke:#8C907F;stroke-width:1.6}
+.map .vgdot{fill:#8C907F}
+.map .rio{stroke:#A9C0C6;opacity:.6}
+.shade{background:linear-gradient(180deg,rgba(246,246,243,0) 20%,rgba(246,246,243,.92) 72%)}
+.readout,.reticle{display:none!important}
+.hero h1{font-size:clamp(36px,5.4vw,68px);font-weight:600;font-variation-settings:"wdth" 100;line-height:1.08;letter-spacing:-.015em;max-width:16ch}
+.hero .ctas .btn.ghost{color:var(--ink)}
+
+/* faixa de factos: simples, sem cor de fundo */
+.facts{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.facts div{font-weight:400;color:var(--muted);font-size:15px;padding:22px 0}
+.facts div+div{border-left:1px solid var(--line)}
+.facts b{font-size:22px;font-weight:600;font-variation-settings:"wdth" 100;color:var(--ink)}
+@media (max-width:720px){.facts div+div{border-top:1px solid var(--line)}}
+
+/* serviços */
+.svc{border-top:1px solid var(--line)}
+.svc:last-of-type{border-bottom:1px solid var(--line)}
+.svc h3{font-size:clamp(20px,1.9vw,23px)}
+.svc svg{opacity:.75;filter:grayscale(1)}
+.also li::before{border-left-color:#9A9C92;border-left-width:8px;border-top-width:8px;top:19px}
+
+/* processo */
+.steps li::before{background:#fff;color:var(--ink);border:1px solid #BDBDB6;font-weight:600;font-size:16px;width:38px;height:38px}
+.steps li::after{top:19px;left:38px;height:1px;background:var(--line)}
+
+/* comentários */
+.reviews .featured blockquote{font-size:clamp(22px,2.6vw,32px);font-weight:500;line-height:1.3;color:var(--ink)}
+.reviews .featured blockquote::before{content:none}
+.reviews figcaption{color:var(--muted);font-weight:500}
+.rv{border-top:1px solid var(--line)}
+.rv .lg{border-color:var(--line);color:var(--muted);font-weight:600}
+.more{font-weight:600;font-size:15px;border:1px solid #BDBDB6;border-radius:2px}
+.more:hover{background:var(--mist);color:var(--ink)}
+#c-abrir{background:var(--ink);border-color:var(--ink);color:#fff}
+#c-abrir:hover{background:#000;color:#fff;filter:none}
+
+/* CATETO360: o tour fica, mais escurecido e sem cores fortes */
+.c360{background:#1E1F1C}
+.c360 h2 em{color:#fff;font-weight:600}
+.pano h3{color:#fff}
+.pano li{border-top-color:#3A3B37}
+.c360 .btn-cli{background:#fff;color:var(--ink);border-color:#fff}
+.c360 .btn-cli:hover{background:#E9E9E4}
+.compass{opacity:.6;filter:grayscale(1)}
+
+/* empresa */
+blockquote{border-top:1px solid var(--line);font-size:clamp(22px,2.4vw,28px);font-weight:500;font-variation-settings:"wdth" 100;line-height:1.3}
+.values div{border:1px solid #BDBDB6;border-radius:2px;padding:10px 18px}
+.values b{font-size:16px;font-weight:600;font-variation-settings:"wdth" 100}
+
+/* contactos: fundo claro */
+.contact{background:var(--mist);color:var(--ink)}
+.contact .lead{color:var(--muted)}
+.phones li{border-top-color:var(--line)}
+.phones a{font-size:clamp(21px,2vw,24px);font-weight:600;font-variation-settings:"wdth" 100}
+.phones a:hover{color:var(--olive)}
+.phones small{color:var(--muted)}
+.addr{color:var(--muted)}
+.addr a{color:var(--ink)}
+.contact .addr a[style]{font-size:19px!important;font-weight:600!important}
+form{border:1px solid var(--line);border-radius:2px}
+.field input,.field select,.field textarea{border:1px solid #CFCFC8;border-radius:2px;font-size:16px}
+.field input:focus,.field select:focus,.field textarea:focus{border-color:var(--ink);box-shadow:0 0 0 3px rgba(30,31,28,.08)}
+.cform{border-radius:2px}
+
+/* rodapé */
+footer{background:#1E1F1C;color:#A9AAA3}
+footer .brand b{font-size:18px}
+footer .brand span{color:#A9AAA3}
+footer .brand svg{filter:grayscale(.4)}
+footer a{color:#DADAD4}
+footer .lre{border-color:#5E605A;font-weight:600}
+.nav a.btn{color:#fff}
+.nav a.btn-cli{color:var(--ink)}
+.facts > .wrap{padding:0 var(--pad)}
+@media (max-width:720px){.facts div+div{border-left:0}}
