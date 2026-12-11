@@ -1,5 +1,5 @@
 /* Versão sóbria do site CATETO: carrega-se por cima do estilo principal.
-   Cores contidas, menos contraste, tipografia mais leve, sem animações. */
+   Cores contidas, tipografia mais leve; abertura escura com o leitor de coordenadas. */
 :root{
   --ink:#1E1F1C;
   --paper:#FFFFFF;
@@ -37,19 +37,25 @@ section{padding:clamp(64px,8vw,112px) 0}
 .langs a+a{border-left:1px solid #BDBDB6}
 .langs a[aria-current]{background:var(--ink);color:#fff}
 
-/* abertura: clara, curvas de nível discretas, sem leitor de coordenadas */
-.hero{background:var(--mist);color:var(--ink);min-height:min(72vh,640px);cursor:default}
-.map .c{stroke:#CFD1C6;stroke-width:1;opacity:1}
-.map .ci{stroke:#B9BCAE;stroke-width:1.4}
-.map .draw{animation:none;stroke-dashoffset:0}
-.map .cota{fill:#9A9C92;font-weight:500;font-size:13px}
-.map .vg{stroke:#8C907F;stroke-width:1.6}
-.map .vgdot{fill:#8C907F}
-.map .rio{stroke:#A9C0C6;opacity:.6}
-.shade{background:linear-gradient(180deg,rgba(246,246,243,0) 20%,rgba(246,246,243,.92) 72%)}
-.readout,.reticle{display:none!important}
-.hero h1{font-size:clamp(36px,5.4vw,68px);font-weight:600;font-variation-settings:"wdth" 100;line-height:1.08;letter-spacing:-.015em;max-width:16ch}
-.hero .ctas .btn.ghost{color:var(--ink)}
+/* abertura: fundo grafite, curvas de nível discretas, cursor com leitura de coordenadas */
+.hero{background:#24261F;color:#fff;min-height:min(80vh,740px);cursor:crosshair}
+.map .c{stroke:#4A4D42;stroke-width:1;opacity:1}
+.map .ci{stroke:#6E7262;stroke-width:1.6}
+.map .cota{fill:#8E9282;font-weight:500;font-size:13px}
+.map .vg{stroke:#B9BFA6;stroke-width:1.8}
+.map .vgdot{fill:#B9BFA6}
+.map .rio{stroke:#5F7E86;opacity:.55}
+.shade{background:linear-gradient(180deg,rgba(36,38,31,0) 25%,rgba(36,38,31,.9) 76%)}
+.reticle circle,.reticle path{stroke:#E6E8DF}
+.readout{background:rgba(24,25,21,.82);border:1px solid rgba(230,232,223,.22);border-radius:2px;color:#D9DBD2}
+.readout strong{color:#fff;font-weight:600}
+.readout small{color:#8E9282}
+.hero h1{font-size:clamp(36px,5.4vw,68px);font-weight:600;font-variation-settings:"wdth" 100;line-height:1.08;letter-spacing:-.015em;max-width:16ch;color:#fff}
+.hero p{color:#C9CBC1}
+.hero .btn{background:#fff;color:var(--ink);border-color:#fff}
+.hero .btn:hover{background:#E9E9E4;border-color:#E9E9E4}
+.hero .ctas .btn.ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.45)}
+.hero .ctas .btn.ghost:hover{background:rgba(255,255,255,.08);border-color:#fff}
 
 /* faixa de factos: simples, sem cor de fundo */
 .facts{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
