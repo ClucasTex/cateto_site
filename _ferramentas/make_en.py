@@ -22,7 +22,7 @@ R('<link rel="stylesheet" href="assets/vendor/pannellum.css">','<link rel="style
 # header
 R('aria-label="CATETO Topografia, início"','aria-label="CATETO Topografia, home"')
 R('aria-label="Abrir menu"','aria-label="Open menu"')
-R('<a href="#servicos">Serviços</a>\n      <a href="#comentarios">Comentários</a>','<a href="#servicos">Services</a>\n      <a href="#comentarios">Reviews</a>')
+R('<a href="#servicos">Serviços</a>\n      <a href="#cateto360">CATETO360</a>\n      <a href="#comentarios">Comentários</a>','<a href="#servicos">Services</a>\n      <a href="#cateto360">CATETO360</a>\n      <a href="#comentarios">Reviews</a>')
 R('<a href="#empresa">Empresa</a>','<a href="#empresa">About</a>')
 R('rel="noopener">Área de clientes</a>\n      <a class="btn" href="#contactos">Pedir orçamento</a>','rel="noopener">Client area</a>\n      <a class="btn" href="#contactos">Request a quote</a>')
 # hero
