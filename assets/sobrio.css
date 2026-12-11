@@ -73,6 +73,11 @@ section{padding:clamp(64px,8vw,112px) 0}
 
 /* processo: mesmo verde-oliva da faixa de factos */
 .process{background:#4F5A3D;color:#fff}
+section.process{padding:clamp(36px,4.5vw,60px) 0}
+.process h2{font-size:clamp(24px,2.6vw,32px)}
+.process .steps{margin-top:28px}
+.process .steps li::before{margin-bottom:14px}
+.process .steps h3{margin-bottom:4px}
 .process h2,.steps h3{color:#fff}
 .steps p{color:#D6DBC9}
 .steps li::before{background:transparent;color:#fff;border:1px solid rgba(255,255,255,.55);font-weight:600;font-size:16px;width:38px;height:38px}
