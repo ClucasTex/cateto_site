@@ -94,9 +94,13 @@ section{padding:clamp(72px,10vw,128px) 0}
 .btn-cli{background:var(--ink);color:#fff;border-color:var(--ink)}
 .btn-cli:hover{background:var(--olive-deep);border-color:var(--olive-deep)}
 .nav .btn-cli{margin-right:-12px}
-.nav .lang{font-weight:700;font-size:15px;border:1.5px solid currentColor;border-radius:4px;padding:3px 7px;letter-spacing:.04em}
-@media (max-width:1160px){.nav .lang{width:auto;margin:6px 0;padding:6px 12px}}
+.top .nav{margin-left:auto}
+.top .lang{order:2;margin-left:22px;font-weight:700;font-size:15px;text-decoration:none;border:1.5px solid currentColor;border-radius:4px;padding:4px 8px;letter-spacing:.04em}
+.top .lang:hover{background:var(--ink);color:#fff}
+.top .menu-btn{order:3}
+@media (max-width:1160px){.top .lang{margin-left:auto;margin-right:6px}}
 @media (min-width:1161px){.top .brand span{display:none}}
+@media (max-width:440px){.top .brand span{display:none}}
 @media (max-width:1440px) and (min-width:1161px){.nav{gap:22px}}
 .c360 .btn-cli{margin-top:20px;background:var(--green);color:var(--ink);border-color:var(--green)}
 @media (max-width:1160px){
@@ -254,6 +258,7 @@ form .btn{margin-top:24px;width:100%;justify-content:center}
 .rv p{margin:0 0 14px;font-size:17px}
 .rv footer{background:none;color:var(--muted);padding:0;font-size:15px;display:flex;gap:10px;align-items:baseline;flex-wrap:wrap}
 .rv footer b{color:var(--ink)}
+.rv .tr{font-size:13px;font-style:italic}
 .rv .lg{font-size:12px;font-weight:700;border:1px solid #B9B68E;border-radius:3px;padding:0 6px;color:var(--olive-mid)}
 .rv[hidden]{display:none}
 .more{margin-top:24px;font:700 16px "Archivo",sans-serif;background:none;color:var(--ink);border:2px solid var(--ink);border-radius:4px;padding:12px 22px;cursor:pointer}
@@ -296,10 +301,10 @@ footer .lre{display:inline-block;border:1px solid #E8E6D6;border-radius:4px;padd
       <a href="#comentarios">Comentários</a>
       <a href="#cateto360">CATETO360</a>
       <a href="#empresa">Empresa</a>
-      <a class="lang" href="en/" lang="en" hreflang="en" title="English version">EN</a>
       <a class="btn btn-cli" href="https://cateto360.com/login.php" target="_blank" rel="noopener">Área de clientes</a>
       <a class="btn" href="#contactos">Pedir orçamento</a>
     </nav>
+    <a class="lang" href="en/" lang="en" hreflang="en" title="English version">EN</a>
   </div>
 </header>
 

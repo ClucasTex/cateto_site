@@ -2,13 +2,13 @@
 (function () {
   var BASE = [
     ["Jorge Fonseca", "2026-09-10", "en", "Quick,efficient, very friendly good communicator,flexible English and Portuguese"],
-    ["Sibylle Winter", "2025-09-24", "pt", "Gostámos muito do profissionalismo do Sr. Teixeira. Trabalhou de forma rápida, fiável e correta. As perguntas foram sempre respondidas. O Sr. Teixeira foi muito simpático, respondeu rapidamente ao nosso pedido e recomendamos vivamente que trabalhemos com ele."],
+    ["Sibylle Winter", "2025-09-24", "pt", "Gostámos muito do profissionalismo do Sr. Teixeira. Trabalhou de forma rápida, fiável e correta. As perguntas foram sempre respondidas. O Sr. Teixeira foi muito simpático, respondeu rapidamente ao nosso pedido e recomendamos vivamente que trabalhemos com ele.", "We were very pleased with Mr Teixeira's professionalism. He worked quickly, reliably and accurately. Our questions were always answered. Mr Teixeira was very friendly, responded quickly to our request, and we highly recommend working with him."],
     ["Michelle Monahan-Little", "2023-09-27", "en", "Thank you very much for your service to us. Our architect told me he was very pleased with your work and I found you were extremely efficient. You were happy to answer our questions. We are very grateful. I will recommend you to anyone I meet who is seeking a topographical survey."],
     ["António Martins", "2023-09-13", "en", "Carlos Teixeira offered an effective and competent job with a swift turnaround time. No fuss, no delays and at a very competitive price too. Specialised professionals like him are hard to find, especially if you are from out of town and just arrived in the area. I can highly recommend his work."],
     ["Johanna Batista", "2022-07-11", "en", "Thank you very much Carlos for your services. They have been of great help. You are a great and efficient professional and I will highly recommend you."],
-    ["Marina R. Ramos", "2022-04-12", "pt", "O Atelier Cateto fez um trabalho muito profissional, de levantamento de uma propriedade antiga. Gostámos muito e recomendamos!"],
-    ["Anne Morizet", "2019-12-01", "fr", "Je recommande pour le sérieux du travail, la réactivité et la gentillesse. Merci Sr Carlos!"],
-    ["Lunelli", "2017-05-26", "fr", "Nous sommes extrêmement satisfaits des services de M.Teixeira. Agréable, très efficace, et surtout rapide et fiable dans ses retours, nous ne pouvons que le recommander. Un grand merci pour son professionnalisme et sa gentillesse !"],
+    ["Marina R. Ramos", "2022-04-12", "pt", "O Atelier Cateto fez um trabalho muito profissional, de levantamento de uma propriedade antiga. Gostámos muito e recomendamos!", "Atelier Cateto did a very professional job surveying an old property. We were very pleased and recommend them!"],
+    ["Anne Morizet", "2019-12-01", "fr", "Je recommande pour le sérieux du travail, la réactivité et la gentillesse. Merci Sr Carlos!", "I recommend them for the seriousness of their work, their responsiveness and their kindness. Thank you, Mr Carlos!"],
+    ["Lunelli", "2017-05-26", "fr", "Nous sommes extrêmement satisfaits des services de M.Teixeira. Agréable, très efficace, et surtout rapide et fiable dans ses retours, nous ne pouvons que le recommander. Un grand merci pour son professionnalisme et sa gentillesse !", "We are extremely satisfied with Mr Teixeira's services. Pleasant, very efficient and, above all, quick and reliable in getting back to us, we can only recommend him. Many thanks for his professionalism and kindness!"],
     ["Francis Hurst", "2016-07-16", "en", "We were very impressed with the work carried out by CATETO in price, quality and timeliness. Carlos also provided additional detail about the land and worked very professionally with our neighbours. We can highly recommend his services."],
     ["Barry Evans", "2015-12-20", "en", "Carlos was recommended to us and we were completely satisfied with the work he undertook for us. The levels and shape of the land were difficult to work with but he produced a very good document. Thank you."],
     ["David Perkins", "2015-12-18", "en", "Carlos helped my wife and myself in a boundary dispute with a neighbour. He was friendly and co-operative and he went about his work efficiently and in a very professional manner. We have no hesitation in recommending him."],
@@ -36,15 +36,19 @@
   if (!list) return;
 
   function data(d) { var p = d.split("-"); return p[2] + "/" + p[1] + "/" + p[0]; }
-  function el(nome, dia, lg, texto, i) {
+  var DE = { pt: "Translated from Portuguese", fr: "Translated from French" };
+  function el(nome, dia, lg, texto, i, trad) {
+    if (EN && trad) { texto = trad; }
     var a = document.createElement("article"); a.className = "rv";
-    if (lg) a.lang = lg;
+    var mostrarTrad = EN && trad;
+    a.lang = mostrarTrad ? "en" : (lg || "");
     var p = document.createElement("p"); p.textContent = texto;
     var f = document.createElement("footer");
     var b = document.createElement("b"); b.textContent = nome;
     var s = document.createElement("span"); s.textContent = data(dia);
     f.appendChild(b); f.appendChild(s);
-    if (LG[lg]) { var t = document.createElement("span"); t.className = "lg"; t.textContent = LG[lg]; f.appendChild(t); }
+    if (mostrarTrad) { var d = document.createElement("span"); d.className = "tr"; d.textContent = DE[lg] || ""; f.appendChild(d); }
+    else if (LG[lg]) { var t = document.createElement("span"); t.className = "lg"; t.textContent = LG[lg]; f.appendChild(t); }
     a.appendChild(p); a.appendChild(f);
     if (i >= SHOW) a.hidden = true;
     return a;
@@ -55,7 +59,7 @@
       return a[1] < b[1] ? 1 : -1;
     });
     list.innerHTML = "";
-    rows.forEach(function (r, i) { list.appendChild(el(r[0], r[1], r[2], r[3], i)); });
+    rows.forEach(function (r, i) { list.appendChild(el(r[0], r[1], r[2], r[3], i, r[4])); });
     more.textContent = T.todos;
     more.hidden = rows.length <= SHOW;
   }
