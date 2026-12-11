@@ -39,8 +39,10 @@ section{padding:clamp(64px,8vw,112px) 0}
 
 /* abertura: fundo grafite, curvas de nível discretas, cursor com leitura de coordenadas */
 .hero{background:#24261F;color:#fff;min-height:min(80vh,740px);cursor:crosshair}
-.map .c{stroke:#4A4D42;stroke-width:1;opacity:1}
-.map .ci{stroke:#6E7262;stroke-width:1.6}
+.hero .tl{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:brightness(.68) saturate(.85)}
+.hero .map{opacity:.55}
+.map .c{stroke:#9A9E8E;stroke-width:1;opacity:.6}
+.map .ci{stroke:#C9CCBE;stroke-width:1.4}
 .map .cota{fill:#8E9282;font-weight:500;font-size:13px}
 .map .vg{stroke:#B9BFA6;stroke-width:1.8}
 .map .vgdot{fill:#B9BFA6}

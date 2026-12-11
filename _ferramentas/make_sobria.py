@@ -20,6 +20,14 @@ def build(src, dst, up):
     css = ('../' if not depth_src else '../../')+'assets/sobrio.css'
     assert s.count('</style>')==1
     s=s.replace('</style>','</style>\n<link rel="stylesheet" href="'+css+'">\n<meta name="robots" content="noindex">',1)
+    # time lapse em fundo na abertura (só na versão sóbria)
+    a_=('../' if not depth_src else '../../')+'assets/'
+    m=re.search(r'<section class="hero" id="inicio"[^>]*>', s); assert m
+    vid=('\n  <video class="tl" muted loop playsinline preload="none" poster="'+a_+'timelapse.jpg" aria-hidden="true" data-src="'+a_+'timelapse.mp4"></video>'
+         '\n  <script>(function(){var v=document.currentScript.previousElementSibling,c=navigator.connection||{};'
+         'if(innerWidth<=880||c.saveData||/2g|3g/.test(c.effectiveType||"")||(matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches))return;'
+         'v.src=v.dataset.src;v.play&&v.play().catch(function(){})})();</script>')
+    s=s[:m.end()]+vid+s[m.end():]
     os.makedirs(os.path.dirname(dst) or '.', exist_ok=True)
     open(dst,'w').write(s)
 build('index.html','sobria/index.html',1)
