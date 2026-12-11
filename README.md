@@ -45,6 +45,6 @@ A secção CATETO360 mostra por trás do texto o tour `tour/principal/` (Estiram
 
 A mudança de DNS pode levar algumas horas a propagar.
 
-## Versão em inglês
+## Versões em inglês e francês
 
-A versão inglesa está em `en/index.html` e `en/privacy.html` (endereço `/en/`). O botão PT/EN no menu muda de língua e as duas páginas têm `hreflang` para o Google, já com os endereços finais em www.cateto.pt. Qualquer alteração de texto na página portuguesa tem de ser feita também em `en/index.html`. Os comentários e os formulários usam os mesmos ficheiros em `assets/`; os pedidos vindos da versão inglesa chegam com "[EN]" no assunto.
+A versão inglesa está em `en/` (`index.html`, `privacy.html`) e a francesa em `fr/` (`index.html`, `confidentialite.html`). O seletor PT/EN/FR no canto superior direito muda de língua, e as páginas têm `hreflang` para o Google, já com os endereços finais em www.cateto.pt. Qualquer alteração de texto na página portuguesa tem de ser feita também em `en/index.html` e `fr/index.html`. Os comentários e os formulários usam os mesmos ficheiros em `assets/`; os pedidos chegam com "[EN]" ou "[FR]" no assunto. As traduções dos comentários estão em `TRAD`, em `assets/comentarios.js`.

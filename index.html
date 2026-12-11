@@ -7,6 +7,7 @@
 <meta name="description" content="CATETO Topografia, Tavira. Levantamentos topográficos, apoio topográfico e fiscalização de obras, trabalhos GPS, levantamentos arquitetónicos e tours virtuais 360°. Desde 2007.">
 <link rel="alternate" hreflang="pt-PT" href="https://www.cateto.pt/">
 <link rel="alternate" hreflang="en" href="https://www.cateto.pt/en/">
+<link rel="alternate" hreflang="fr" href="https://www.cateto.pt/fr/">
 <link rel="alternate" hreflang="x-default" href="https://www.cateto.pt/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -95,10 +96,13 @@ section{padding:clamp(72px,10vw,128px) 0}
 .btn-cli:hover{background:var(--olive-deep);border-color:var(--olive-deep)}
 .nav .btn-cli{margin-right:-12px}
 .top .nav{margin-left:auto}
-.top .lang{order:2;margin-left:22px;font-weight:700;font-size:15px;text-decoration:none;border:1.5px solid currentColor;border-radius:4px;padding:4px 8px;letter-spacing:.04em}
-.top .lang:hover{background:var(--ink);color:#fff}
+.langs{order:2;margin-left:20px;display:flex;border:1.5px solid var(--ink);border-radius:4px;overflow:hidden}
+.langs a{font-weight:700;font-size:14px;text-decoration:none;padding:5px 7px;letter-spacing:.03em}
+.langs a+a{border-left:1.5px solid var(--ink)}
+.langs a[aria-current]{background:var(--ink);color:#fff}
+.langs a:not([aria-current]):hover{background:var(--mist)}
 .top .menu-btn{order:3}
-@media (max-width:1160px){.top .lang{margin-left:auto;margin-right:6px}}
+@media (max-width:1160px){.langs{margin-left:auto;margin-right:6px}}
 @media (min-width:1161px){.top .brand span{display:none}}
 @media (max-width:440px){.top .brand span{display:none}}
 @media (max-width:1440px) and (min-width:1161px){.nav{gap:22px}}
@@ -304,7 +308,11 @@ footer .lre{display:inline-block;border:1px solid #E8E6D6;border-radius:4px;padd
       <a class="btn btn-cli" href="https://cateto360.com/login.php" target="_blank" rel="noopener">Área de clientes</a>
       <a class="btn" href="#contactos">Pedir orçamento</a>
     </nav>
-    <a class="lang" href="en/" lang="en" hreflang="en" title="English version">EN</a>
+    <div class="langs" aria-label="Língua">
+      <a href="./" lang="pt" hreflang="pt-PT" aria-current="true">PT</a>
+      <a href="en/" lang="en" hreflang="en" title="English">EN</a>
+      <a href="fr/" lang="fr" hreflang="fr" title="Français">FR</a>
+    </div>
   </div>
 </header>
 
