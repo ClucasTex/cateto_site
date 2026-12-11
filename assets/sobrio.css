@@ -57,12 +57,12 @@ section{padding:clamp(64px,8vw,112px) 0}
 .hero .ctas .btn.ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.45)}
 .hero .ctas .btn.ghost:hover{background:rgba(255,255,255,.08);border-color:#fff}
 
-/* faixa de factos: simples, sem cor de fundo */
-.facts{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
-.facts div{font-weight:400;color:var(--muted);font-size:15px;padding:22px 0}
-.facts div+div{border-left:1px solid var(--line)}
-.facts b{font-size:22px;font-weight:600;font-variation-settings:"wdth" 100;color:var(--ink)}
-@media (max-width:720px){.facts div+div{border-top:1px solid var(--line)}}
+/* faixa de factos: verde-oliva discreto para separar da abertura e dos serviços */
+.facts{background:#4F5A3D;border:0;color:#fff}
+.facts div{font-weight:400;color:#D6DBC9;font-size:15px;padding:22px 0}
+.facts div+div{border-left:1px solid rgba(255,255,255,.18)}
+.facts b{font-size:22px;font-weight:600;font-variation-settings:"wdth" 100;color:#fff}
+@media (max-width:720px){.facts div+div{border-top:1px solid rgba(255,255,255,.18)}}
 
 /* serviços */
 .svc{border-top:1px solid var(--line)}
