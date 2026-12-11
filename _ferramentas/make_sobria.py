@@ -23,10 +23,13 @@ def build(src, dst, up):
     # time lapse em fundo na abertura (só na versão sóbria)
     a_=('../' if not depth_src else '../../')+'assets/'
     m=re.search(r'<section class="hero" id="inicio"[^>]*>', s); assert m
-    vid=('\n  <video class="tl" muted loop playsinline preload="none" poster="'+a_+'timelapse.jpg" aria-hidden="true" data-src="'+a_+'timelapse.mp4"></video>'
+    vid=('\n  <video class="tl" autoplay muted loop playsinline preload="none" poster="'+a_+'timelapse.jpg" aria-hidden="true" data-src="'+a_+'timelapse.mp4"></video>'
          '\n  <script>(function(){var v=document.currentScript.previousElementSibling,c=navigator.connection||{};'
-         'if(innerWidth<=880||c.saveData||/2g|3g/.test(c.effectiveType||"")||(matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches))return;'
-         'v.src=v.dataset.src;v.play&&v.play().catch(function(){})})();</script>')
+         'if(innerWidth<=880||c.saveData)return;'
+         'v.muted=true;v.src=v.dataset.src;v.load();'
+         'function go(){var p=v.play();if(p&&p.catch)p.catch(function(){})}'
+         'v.addEventListener("canplay",go,{once:true});go();'
+         'document.addEventListener("click",go,{once:true})})();</script>')
     s=s[:m.end()]+vid+s[m.end():]
     os.makedirs(os.path.dirname(dst) or '.', exist_ok=True)
     open(dst,'w').write(s)
