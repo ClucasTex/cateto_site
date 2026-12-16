@@ -18,6 +18,7 @@ R('<meta property="og:locale" content="pt_PT">','<meta property="og:locale" cont
 R('"description": "Levantamentos topográficos, apoio topográfico e fiscalização de obras, trabalhos GPS, levantamentos arquitetónicos e tours virtuais 360° no Algarve.",','"description": "Land and topographic surveys, construction setting-out and supervision, GPS work, measured building surveys and 360° virtual tours in the Algarve.",')
 R('"url": "https://www.cateto.pt/",','"url": "https://www.cateto.pt/en/",')
 R('"knowsAbout": ["Levantamentos topográficos", "Fiscalização de obras", "Implantação de obra", "Levantamentos arquitetónicos", "Tours virtuais 360°"]','"knowsAbout": ["Topographic surveys", "Construction supervision", "Setting-out", "Measured building surveys", "360° virtual tours"]')
+R('<link rel="icon" href="assets/favicon.ico" sizes="any">\n<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">\n<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">\n<link rel="manifest" href="assets/site.webmanifest">\n','<link rel="icon" href="../assets/favicon.ico" sizes="any">\n<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">\n<link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">\n<link rel="manifest" href="../assets/site.webmanifest">\n')
 R('<link rel="stylesheet" href="assets/vendor/pannellum.css">','<link rel="stylesheet" href="../assets/vendor/pannellum.css">')
 # header
 R('aria-label="CATETO Topografia, início"','aria-label="CATETO Topografia, home"')
