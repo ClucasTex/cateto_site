@@ -74,7 +74,7 @@ section{padding:clamp(64px,8vw,112px) 0}
 .also li::before{border-left-color:#9A9C92;border-left-width:8px;border-top-width:8px;top:19px}
 
 /* processo: mesmo verde-oliva da faixa de factos */
-.process{background:#4F5A3D;color:#fff}
+.process{background:linear-gradient(rgba(79,90,61,.74),rgba(79,90,61,.80)),url(foto-campo.jpg) center 60%/cover #4F5A3D;color:#fff}
 section.process{padding:clamp(36px,4.5vw,60px) 0}
 .process h2{font-size:clamp(24px,2.6vw,32px)}
 .process .steps{margin-top:28px}
