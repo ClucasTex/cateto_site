@@ -74,9 +74,11 @@ section{padding:clamp(64px,8vw,112px) 0}
 .also li::before{border-left-color:#9A9C92;border-left-width:8px;border-top-width:8px;top:19px}
 
 /* processo: mesmo verde-oliva da faixa de factos */
-.process{background:linear-gradient(rgba(79,90,61,.74),rgba(79,90,61,.80)),url(foto-campo.jpg) center 45%/cover #4F5A3D;color:#fff}
-/* o GPS no topo do bastão fica sempre ~40px abaixo do topo da faixa (foto 640x474, GPS a 41,5% da altura) */
-@media (min-width:881px){.process{background-position:center,center calc(40px - 30.8vw)}}
+.process{background:linear-gradient(180deg,rgba(79,90,61,.30) 0%,rgba(79,90,61,.55) 30%,rgba(79,90,61,.88) 55%,rgba(79,90,61,.92) 100%),url(foto-campo.jpg) 50% 20%/cover #4F5A3D;color:#fff}
+/* a estação total (a 29% da altura e 47% da largura da foto 1920x864) fica na linha do título, à direita dele, sem tocar nos passos */
+@media (min-width:881px){.process{background-position:center,center calc(18px - 13vw)}}
+.process h2{text-shadow:0 1px 12px rgba(0,0,0,.25)}
+@media (max-width:880px){.process{background-image:linear-gradient(rgba(79,90,61,.72),rgba(79,90,61,.9)),url(foto-campo.jpg)}}
 section.process{padding:clamp(36px,4.5vw,60px) 0}
 .process h2{font-size:clamp(24px,2.6vw,32px)}
 .process .steps{margin-top:28px}
