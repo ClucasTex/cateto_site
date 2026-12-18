@@ -32,7 +32,7 @@ R('<span>Cota</span>','<span>Elev.</span>')
 R('<h1>Medimos o terreno antes de ele ser obra.</h1>','<h1>We measure the land before it becomes a building site.</h1>')
 R('<a class="btn" href="#contactos">Pedir orçamento</a>\n      <a class="btn ghost" href="#comentarios">Ler o que dizem os clientes</a>','<a class="btn" href="#contactos">Request a quote</a>\n      <a class="btn ghost" href="#comentarios">Read what clients say</a>')
 R('<div><b>Desde 2007</b>empresa sediada em Tavira</div>','<div><b>Since 2007</b>based in Tavira, Algarve</div>')
-R('<div><b>+25 anos</b>de experiência do sócio-gerente em obra</div>','<div><b>25+ years</b>of on-site experience</div>')
+R('<div><b>+35 anos</b>de experiência, desde 1990</div>','<div><b>35+ years</b>of experience, since 1990</div>')
 R('<b>Comentários</b>de clientes</a>','<b>Reviews</b>from our clients</a>')
 # services
 R('<h2>Tudo o que a obra precisa do terreno.</h2>','<h2>Everything your project needs from the land.</h2>')
@@ -79,7 +79,7 @@ R('rel="noopener">Entrar na área de clientes</a>','rel="noopener">Go to the cli
 # about
 R('<h2>A empresa</h2>','<h2>About us</h2>')
 R('<blockquote>A sua satisfação é a nossa preocupação.<cite>','<blockquote>Your satisfaction is our priority.<cite>')
-R('<p class="lead">A CATETO foi fundada em 2007 em Tavira e afirmou-se na prestação de serviços de topografia, apoiada em mais de 25 anos de experiência do seu sócio-gerente.</p>','<p class="lead">CATETO was founded in Tavira in 2007 and has built its reputation in land surveying, backed by more than 25 years of experience of its managing partner.</p>')
+R('<p class="lead">A CATETO foi fundada em 2007 em Tavira e afirmou-se na prestação de serviços de topografia, apoiada em mais de 35 anos de experiência do seu sócio-gerente, que começou a carreira em 1990.</p>','<p class="lead">CATETO was founded in Tavira in 2007 and has built its reputation in land surveying, backed by more than 35 years of experience of its managing partner, whose career began in 1990.</p>')
 R('<p>O nosso objetivo é prestar um serviço de qualidade, fornecendo todos os elementos de campo necessários a qualquer obra ou projeto, com uma forte aposta na relação qualidade/preço.</p>','<p>Our aim is to provide a quality service, delivering all the field data that any project or construction work needs, with a strong focus on value for money.</p>')
 R('<div><b>Rigor</b></div>\n        <div><b>Profissionalismo</b></div>\n        <div><b>Rapidez</b></div>','<div><b>Accuracy</b></div>\n        <div><b>Professionalism</b></div>\n        <div><b>Speed</b></div>')
 # topview
