@@ -114,17 +114,17 @@ blockquote{border-top:1px solid var(--line);font-size:clamp(22px,2.4vw,28px);fon
 .values div{border:1px solid #BDBDB6;border-radius:2px;padding:10px 18px}
 .values b{font-size:16px;font-weight:600;font-variation-settings:"wdth" 100}
 
-/* contactos: fundo claro */
-.contact{background:var(--mist);color:var(--ink)}
-.contact .lead{color:var(--muted)}
-.phones li{border-top-color:var(--line)}
+/* contactos: verde-oliva, como "Como trabalhamos"; o formulário fica em branco */
+.contact{background:#4F5A3D;color:#fff}
+.contact .lead{color:#D6DBC9}
+.phones li{border-top-color:rgba(255,255,255,.2)}
 .phones a{font-size:clamp(21px,2vw,24px);font-weight:600;font-variation-settings:"wdth" 100}
-.phones a:hover{color:var(--olive)}
-.phones small{color:var(--muted)}
-.addr{color:var(--muted)}
-.addr a{color:var(--ink)}
+.phones a:hover{color:#E6E8DF}
+.phones small{color:#C9CEBB}
+.addr{color:#D6DBC9}
+.addr a{color:#fff}
 .contact .addr a[style]{font-size:19px!important;font-weight:600!important}
-form{border:1px solid var(--line);border-radius:2px}
+form{border:0;border-radius:2px}
 .field input,.field select,.field textarea{border:1px solid #CFCFC8;border-radius:2px;font-size:16px}
 .field input:focus,.field select:focus,.field textarea:focus{border-color:var(--ink);box-shadow:0 0 0 3px rgba(30,31,28,.08)}
 .cform{border-radius:2px}
