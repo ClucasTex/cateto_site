@@ -176,7 +176,14 @@ section{padding:clamp(72px,10vw,128px) 0}
 @media (max-width:560px){.also ul{columns:1}}
 
 /* ---------- processo ---------- */
-.process{background:var(--mist)}
+.process{background:linear-gradient(180deg,rgba(47,45,14,.30) 0%,rgba(47,45,14,.55) 30%,rgba(47,45,14,.86) 55%,rgba(47,45,14,.92) 100%),url(../assets/foto-campo.jpg) 50% 20%/cover var(--olive-deep);color:#fff;padding:clamp(36px,4.5vw,60px) 0}
+@media (min-width:881px){.process{background-position:center,center calc(18px - 13vw)}}
+@media (max-width:880px){.process{background-image:linear-gradient(rgba(47,45,14,.72),rgba(47,45,14,.9)),url(../assets/foto-campo.jpg)}}
+.process h2{color:#fff;font-size:clamp(26px,2.8vw,36px);text-shadow:0 1px 12px rgba(0,0,0,.3)}
+.process .steps{margin-top:28px}
+.process .steps li::before{margin-bottom:14px}
+.process .steps h3{color:#fff;margin-bottom:4px}
+.process .steps p{color:#E8E6C9}
 .steps{list-style:none;padding:0;margin:56px 0 0;display:grid;grid-template-columns:repeat(4,1fr);gap:0;counter-reset:s}
 .steps li{counter-increment:s;padding:0 24px 0 0;position:relative}
 .steps li::before{content:counter(s);display:flex;align-items:center;justify-content:center;width:44px;height:44px;border-radius:50%;background:var(--ink);color:var(--green);font-weight:800;font-size:18px;margin-bottom:22px;position:relative;z-index:1}

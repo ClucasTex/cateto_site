@@ -19,6 +19,8 @@ R('"description": "Levantamentos topográficos, apoio topográfico e fiscalizaç
 R('"url": "https://www.cateto.pt/",','"url": "https://www.cateto.pt/en/",')
 R('"knowsAbout": ["Levantamentos topográficos", "Fiscalização de obras", "Implantação de obra", "Levantamentos arquitetónicos", "Tours virtuais 360°"]','"knowsAbout": ["Topographic surveys", "Construction supervision", "Setting-out", "Measured building surveys", "360° virtual tours"]')
 R('<link rel="icon" href="assets/favicon.ico" sizes="any">\n<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">\n<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">\n<link rel="manifest" href="assets/site.webmanifest">\n','<link rel="icon" href="../assets/favicon.ico" sizes="any">\n<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">\n<link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">\n<link rel="manifest" href="../assets/site.webmanifest">\n')
+R('url(assets/foto-campo.jpg) 50% 20%','url(../assets/foto-campo.jpg) 50% 20%')
+R('rgba(47,45,14,.9)),url(assets/foto-campo.jpg)','rgba(47,45,14,.9)),url(../assets/foto-campo.jpg)')
 R('<link rel="stylesheet" href="assets/vendor/pannellum.css">','<link rel="stylesheet" href="../assets/vendor/pannellum.css">')
 # header
 R('aria-label="CATETO Topografia, início"','aria-label="CATETO Topografia, home"')
