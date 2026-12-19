@@ -86,7 +86,7 @@ R('<p>O nosso objetivo é prestar um serviço de qualidade, fornecendo todos os 
 R('<div><b>Rigor</b></div>\n        <div><b>Profissionalismo</b></div>\n        <div><b>Rapidez</b></div>','<div><b>Accuracy</b></div>\n        <div><b>Professionalism</b></div>\n        <div><b>Speed</b></div>')
 # topview
 R('<h2>TOPVIEW: um só programa para o GPS e para a estação total.</h2>','<h2>TOPVIEW: one program for both GPS and total station.</h2>')
-R('<p class="lead" style="margin-top:18px">Software de levantamento para Windows e Android, compatível com a maioria dos recetores GPS e estações totais e com os programas de topografia mais usados em PC.</p>','<p class="lead" style="margin-top:18px">Field survey software for Windows and Android, compatible with most GPS receivers and total stations and with the most widely used surveying programs on PC.</p>')
+R('<p class="lead" style="margin-top:12px">Software de levantamento para Windows e Android, compatível com a maioria dos recetores GPS e estações totais e com os programas de topografia mais usados em PC.</p>','<p class="lead" style="margin-top:12px">Field survey software for Windows and Android, compatible with most GPS receivers and total stations and with the most widely used surveying programs on PC.</p>')
 R('<li>Licença PC gratuita para preparar e pós-processar dados</li>','<li>Free PC licence to prepare and post-process data</li>')
 R('<li>Licenças permanentes ou temporárias</li>','<li>Permanent or temporary licences</li>')
 R('<li>20 dias de utilização gratuita para experimentar</li>','<li>20-day free trial</li>')
