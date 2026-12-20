@@ -55,10 +55,10 @@ for a,b in [('Nivelamentos geométricos','Precise levelling'),('Poligonais para 
     R('<li>'+a+'</li>','<li>'+b+'</li>')
 # process
 R('<h2 id="proc-t">Como trabalhamos</h2>','<h2 id="proc-t">How we work</h2>')
-R('<li><h3>Pedido</h3><p>Diz-nos o local, o fim do trabalho e o prazo. Respondemos com um orçamento.</p></li>','<li><h3>Request</h3><p>Tell us the location, the purpose of the work and the deadline. We reply with a quote.</p></li>')
+R('<li><h3>Pedido</h3><p>Diga-nos o local, o fim do trabalho e o prazo. Respondemos com um orçamento.</p></li>','<li><h3>Request</h3><p>Tell us the location, the purpose of the work and the deadline. We reply with a quote.</p></li>')
 R('<li><h3>Campo</h3><p>Deslocamo-nos ao local e fazemos o levantamento de tudo o que o trabalho exige.</p></li>','<li><h3>Fieldwork</h3><p>We go to the site and survey everything the job requires.</p></li>')
 R('<li><h3>Gabinete</h3><p>Tratamos os dados, desenhamos as peças e elaboramos os cálculos necessários.</p></li>','<li><h3>Office</h3><p>We process the data, prepare the drawings and carry out the necessary calculations.</p></li>')
-R('<li><h3>Entrega</h3><p>Recebe as peças desenhadas e escritas, prontas para o projeto ou para a obra.</p></li>','<li><h3>Delivery</h3><p>You receive the drawings and reports, ready for the design team or the building site.</p></li>')
+R('<li><h3>Entrega</h3><p>Receba as peças desenhadas e escritas, prontas para o projeto ou para a obra.</p></li>','<li><h3>Delivery</h3><p>You receive the drawings and reports, ready for the design team or the building site.</p></li>')
 # reviews
 R('<h2>O que dizem os clientes</h2><p class="lead">Clientes em Portugal e no estrangeiro escrevem sobre o nosso trabalho, em português, inglês e francês.</p>','<h2>What our clients say</h2><p class="lead">Clients in Portugal and abroad write about our work, in English, Portuguese and French.</p>')
 R('<figcaption>José P. Vieira, Project Manager na Martifer Solar</figcaption>','<figcaption>José P. Vieira, Project Manager at Martifer Solar</figcaption>')
