@@ -115,9 +115,8 @@ R('<p class="form-note">Os dados servem só para responder ao seu pedido. Veja a
 R('<button class="btn" type="submit">Enviar pedido</button>','<button class="btn" type="submit">Send request</button>')
 # footer
 R('<span>© 2026 CATETO, Carlos Teixeira Topografia. NIF 508 009 189. Tavira, Portugal.</span>','<span>© 2026 CATETO, Carlos Teixeira Topografia. VAT PT 508 009 189. Tavira, Portugal.</span>')
+R('rel="noopener">Livro de Reclamações</a> &nbsp; <a href="https://www.consumoalgarve.pt/" target="_blank" rel="noopener" title="Centro de Arbitragem de Conflitos de Consumo do Algarve">Resolução de litígios</a>','rel="noopener" lang="pt" title="Electronic Complaints Book">Livro de Reclamações</a> &nbsp; <a href="https://www.consumoalgarve.pt/" target="_blank" rel="noopener" title="Algarve Consumer Arbitration Centre">Dispute resolution</a>')
 R('rel="noopener">Área de clientes</a> &nbsp; <a href="privacidade.html">Política de privacidade</a>','rel="noopener">Client area</a> &nbsp; <a href="privacy.html">Privacy policy</a>')
-R('rel="noopener">Livro de Reclamações</a>','rel="noopener" lang="pt">Livro de Reclamações</a>')
-R('<p>Em caso de litígio de consumo, o consumidor pode recorrer ao <a href="https://www.consumoalgarve.pt/" target="_blank" rel="noopener">Centro de Arbitragem de Conflitos de Consumo do Algarve</a> (Faro). Mais informação no <a href="https://www.consumidor.gov.pt/" target="_blank" rel="noopener">Portal do Consumidor</a>.</p>','<p>Complaints can be filed in the official Portuguese Complaints Book (Livro de Reclamações). In a consumer dispute, consumers may refer to the <a href="https://www.consumoalgarve.pt/" target="_blank" rel="noopener">Algarve Consumer Arbitration Centre</a> (Faro). More information on the <a href="https://www.consumidor.gov.pt/" target="_blank" rel="noopener">Portuguese Consumer Portal</a>.</p>')
 # scripts
 R('<script src="assets/config.js"></script>','<script src="../assets/config.js"></script>\n<script>CATETO.TOUR=CATETO.TOUR&&"../"+CATETO.TOUR;CATETO.PANORAMA="../"+CATETO.PANORAMA;</script>')
 R('<script src="assets/enviar.js"></script>','<script src="../assets/enviar.js"></script>')
