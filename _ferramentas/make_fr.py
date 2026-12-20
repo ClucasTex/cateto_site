@@ -85,7 +85,7 @@ P=[
 ('<small>Mobile and WhatsApp</small>','<small>Portable et WhatsApp</small>'),
 ('<small>Mobile</small>','<small>Portable</small>'),
 ('<small>Office</small>','<small>Bureau</small>'),
-('>Open in Maps</a>','>Voir sur la carte</a>'),
+
 ('<strong>Opening hours</strong><br>Monday to Friday, 8:00 to 18:00<br>Saturday and Sunday, closed','<strong>Horaires</strong><br>Du lundi au vendredi, de 8h à 18h<br>Samedi et dimanche, fermé'),
 ('<h3>Request a quote</h3>','<h3>Demande de devis</h3>'),
 ('<p>Your request goes straight to CATETO. We will reply by email or phone. We speak English.</p>','<p>Votre demande est envoyée directement à CATETO. Nous répondons par e-mail ou par téléphone. Nous parlons français.</p>'),
