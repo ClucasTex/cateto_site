@@ -305,16 +305,24 @@ footer .lre{display:inline-block;border:1px solid #E8E6D6;border-radius:4px;padd
 @media (prefers-reduced-motion:reduce){
   .map .draw{animation:none;stroke-dashoffset:0}
 }
+
+.emp-c{background:var(--mist)}
+.ec-head{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,5fr);gap:56px;align-items:end}
+.ec-head .lead{margin-top:16px}.emp-c blockquote{margin:0}
+.ec-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:48px}
+.ec-card{background:#fff;border:1px solid var(--line);border-radius:2px;padding:30px 28px 32px;border-top:3px solid var(--olive)}
+.ec-top{display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:24px}
+.ec-c{color:var(--olive)}.ec-c .ico{width:48px;height:48px}
+.ec-k{font-size:14px;font-weight:600;color:#9A9C92;letter-spacing:.08em}
+.ec-card h3{font-size:20px;margin-bottom:8px}.ec-card p{color:var(--muted);margin:0}
+@media (max-width:880px){.ec-head,.ec-grid{grid-template-columns:1fr}.ec-head{gap:28px}}
 </style>
 </head>
 <body>
 
 <header class="top">
   <div class="wrap">
-    <a class="brand" href="#inicio" aria-label="CATETO Topografia, home">
-      <svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true"><path d="M3 31 V3 L31 31 Z" fill="#A6CD24"/><path d="M3 31 V3" stroke="#837B30" stroke-width="4"/><path d="M3 31 H31" stroke="#FFAD5B" stroke-width="4"/><rect x="3" y="24" width="7" height="7" fill="none" stroke="#000" stroke-width="1.6"/></svg>
-      <b>CATETO</b><span>Topografia</span>
-    </a>
+    <a class="brand" href="#inicio" aria-label="CATETO Topografia, home"><img src="../assets/logo-cateto.png" alt="CATETO, Carlos Teixeira Topografia" height="46" style="display:block;height:46px;width:auto"></a>
     <button class="menu-btn" aria-label="Open menu" aria-expanded="false" aria-controls="nav">
       <svg width="28" height="28" viewBox="0 0 28 28" aria-hidden="true"><path d="M3 8h22M3 14h22M3 20h22" stroke="#000" stroke-width="2.4"/></svg>
     </button>
@@ -415,23 +423,11 @@ footer .lre{display:inline-block;border:1px solid #E8E6D6;border-radius:4px;padd
   </div>
 </div>
 
-<section class="about" id="empresa">
-  <div class="wrap split">
-    <div class="side">
-      <h2>About us</h2>
-      <blockquote>Your satisfaction is our priority.<cite>CATETO Topografia</cite></blockquote>
-    </div>
-    <div>
-      <p class="lead">CATETO was founded in Tavira in 2007 and has built its reputation in land surveying, backed by more than 35 years of experience of its managing partner, whose career began in 1990.</p>
-      <p>Our aim is to provide a quality service, delivering all the field data that any project or construction work needs, with a strong focus on value for money.</p>
-      <div class="values">
-        <div><b>Accuracy</b></div>
-        <div><b>Professionalism</b></div>
-        <div><b>Speed</b></div>
-      </div>
-    </div>
-  </div>
-</section>
+<section class="about emp-c" id="empresa"><div class="wrap">
+  <div class="ec-head"><div><h2>About us</h2><p class="lead">Founded in Tavira in 2007, CATETO provides land surveying services to private clients, design offices, construction companies and public bodies. Its managing partner has worked in surveying since 1990.</p></div>
+    <blockquote>Your satisfaction is our priority.<cite>CATETO Topografia</cite></blockquote></div>
+  <div class="ec-grid"><article class="ec-card"><div class="ec-top"><span class="ec-c"><svg viewBox="0 0 48 48" aria-hidden="true" class="ico"><g fill="currentColor"><rect x="21.5" y="4" width="5" height="8" rx="1" transform="rotate(0 24 24)"/><rect x="21.5" y="4" width="5" height="8" rx="1" transform="rotate(45 24 24)"/><rect x="21.5" y="4" width="5" height="8" rx="1" transform="rotate(90 24 24)"/><rect x="21.5" y="4" width="5" height="8" rx="1" transform="rotate(135 24 24)"/><rect x="21.5" y="4" width="5" height="8" rx="1" transform="rotate(180 24 24)"/><rect x="21.5" y="4" width="5" height="8" rx="1" transform="rotate(225 24 24)"/><rect x="21.5" y="4" width="5" height="8" rx="1" transform="rotate(270 24 24)"/><rect x="21.5" y="4" width="5" height="8" rx="1" transform="rotate(315 24 24)"/></g><circle cx="24" cy="24" r="12" fill="none" stroke="currentColor" stroke-width="2.4"/><circle cx="24" cy="24" r="4.5" fill="none" stroke="currentColor" stroke-width="2.4"/></svg></span><span class="ec-k">01</span></div><h3>Experience</h3><p>More than 35 years in the field, on public and private works of every size. We put that experience to work on every project.</p></article><article class="ec-card"><div class="ec-top"><span class="ec-c"><svg viewBox="0 0 48 48" aria-hidden="true" class="ico" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round"><circle cx="24" cy="19" r="12"/><circle cx="24" cy="19" r="6.5"/><path d="M16.5 28.5 12 42l6-2.5 3.5 5 3-13"/><path d="M31.5 28.5 36 42l-6-2.5-3.5 5-3-13"/></svg></span><span class="ec-k">02</span></div><h3>Speed and quality</h3><p>We respond quickly and meet deadlines, without compromising the quality of what we deliver.</p></article><article class="ec-card"><div class="ec-top"><span class="ec-c"><svg viewBox="0 0 48 48" aria-hidden="true" class="ico" fill="none" stroke="currentColor" stroke-width="2.4"><rect x="4" y="17" width="40" height="14" rx="2"/><path d="M10 17v6M16 17v4M22 17v6M28 17v4M34 17v6M40 17v4" stroke-width="2"/></svg></span><span class="ec-k">03</span></div><h3>Accuracy</h3><p>Whatever the size of the job, accuracy is in our DNA, from the field to delivery.</p></article></div>
+</div></section>
 
 <section id="servicos">
   <div class="wrap split">
@@ -632,7 +628,7 @@ footer .lre{display:inline-block;border:1px solid #E8E6D6;border-radius:4px;padd
 
 <footer>
   <div class="wrap">
-    <span class="brand"><svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true"><path d="M3 31 V3 L31 31 Z" fill="#A6CD24"/><path d="M3 31 V3" stroke="#837B30" stroke-width="4"/><path d="M3 31 H31" stroke="#FFAD5B" stroke-width="4"/><rect x="3" y="24" width="7" height="7" fill="none" stroke="#fff" stroke-width="1.6"/></svg><b>CATETO</b><span>Topografia</span></span>
+    <span class="brand"><img src="../assets/logo-cateto-escuro.png" alt="CATETO, Carlos Teixeira Topografia" height="42" style="display:block;height:42px;width:auto"></span>
     <span>© 2026 CATETO, Carlos Teixeira Topografia. VAT PT 508 009 189. Tavira, Portugal.</span>
     <span><a href="#topview">Software TOPVIEW</a> &nbsp; <a href="https://cateto360.com/login.php" target="_blank" rel="noopener">Client area</a> &nbsp; <a href="privacy.html">Privacy policy</a> &nbsp; <a href="https://www.livroreclamacoes.pt/" target="_blank" rel="noopener" lang="pt" title="Electronic Complaints Book">Livro de Reclamações</a> &nbsp; <a href="https://www.consumoalgarve.pt/" target="_blank" rel="noopener" title="Algarve Consumer Arbitration Centre">Dispute resolution</a></span>
   </div>
