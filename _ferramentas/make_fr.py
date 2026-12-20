@@ -30,7 +30,7 @@ P=[
 ('<div><b>Since 2007</b>based in Tavira, Algarve</div>','<div><b>Depuis 2007</b>entreprise basée à Tavira</div>'),
 ('<div><b>35+ years</b>of experience, since 1990</div>',"<div><b>+35 ans</b>d'expérience, depuis 1990</div>"),
 ('<b>Reviews</b>from our clients</a>','<b>Avis</b>de nos clients</a>'),
-('<h2>Everything your project needs from the land.</h2>','<h2>Tout ce que votre projet attend du terrain.</h2>'),
+('<h2>Surveying for design and construction.</h2>','<h2>Topographie pour le projet et le chantier.</h2>'),
 ('We provide the field data that any project or construction work needs, from the first survey to the as-built drawings.',"Nous fournissons les données de terrain nécessaires à tout projet ou chantier, du premier levé jusqu'aux plans de récolement."),
 ('>Talk to us about a project</a>','>Parlons de votre projet</a>'),
 ('<h3>Topographic surveys</h3>','<h3>Levés topographiques</h3>'),

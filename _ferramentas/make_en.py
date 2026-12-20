@@ -37,7 +37,7 @@ R('<div><b>Desde 2007</b>empresa sediada em Tavira</div>','<div><b>Since 2007</b
 R('<div><b>+35 anos</b>de experiência, desde 1990</div>','<div><b>35+ years</b>of experience, since 1990</div>')
 R('<b>Comentários</b>de clientes</a>','<b>Reviews</b>from our clients</a>')
 # services
-R('<h2>Tudo o que a obra precisa do terreno.</h2>','<h2>Everything your project needs from the land.</h2>')
+R('<h2>Topografia para projeto e obra.</h2>','<h2>Surveying for design and construction.</h2>')
 R('<p class="lead">Fornecemos os elementos de campo necessários a qualquer projeto ou obra, do primeiro levantamento às telas finais.</p>','<p class="lead">We provide the field data that any project or construction work needs, from the first survey to the as-built drawings.</p>')
 R('>Falar sobre um projeto</a>','>Talk to us about a project</a>')
 R('<h3>Levantamentos topográficos</h3>','<h3>Topographic surveys</h3>')
