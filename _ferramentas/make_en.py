@@ -31,7 +31,7 @@ R('rel="noopener">Área de clientes</a>\n      <a class="btn" href="#contactos">
 # hero
 R('aria-label="Apresentação"','aria-label="Introduction"')
 R('<span>Cota</span>','<span>Elev.</span>')
-R('<h1>CATETO Topografia</h1>\n    <p>Levantamentos topográficos e arquitetónicos, cadastro predial e acompanhamento e fiscalização de obras.</p>','<h1>CATETO Topografia</h1>\n    <p>Topographic and measured building surveys, cadastral surveys, and construction support and supervision.</p>')
+R('<h1>CATETO Topografia</h1>\n    <p>Levantamentos topográficos e arquitetónicos, cadastro predial, acompanhamento e fiscalização de obras.</p>','<h1>CATETO Topografia</h1>\n    <p>Topographic and measured building surveys, cadastral surveys, construction support and supervision.</p>')
 R('<a class="btn" href="#contactos">Pedir orçamento</a>\n      <a class="btn ghost" href="#comentarios">Ler o que dizem os clientes</a>','<a class="btn" href="#contactos">Request a quote</a>\n      <a class="btn ghost" href="#comentarios">Read what clients say</a>')
 R('<div><b>Desde 2007</b>empresa sediada em Tavira</div>','<div><b>Since 2007</b>based in Tavira, Algarve</div>')
 R('<div><b>+35 anos</b>de experiência, desde 1990</div>','<div><b>35+ years</b>of experience, since 1990</div>')

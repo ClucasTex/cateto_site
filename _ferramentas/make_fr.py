@@ -25,7 +25,7 @@ P=[
 ('>Request a quote</a>','>Demander un devis</a>',2),
 ('aria-label="Introduction"','aria-label="Présentation"'),
 ('<span>Elev.</span>','<span>Alt.</span>'),
-('<h1>CATETO Topografia</h1>\n    <p>Topographic and measured building surveys, cadastral surveys, and construction support and supervision.</p>','<h1>CATETO Topografia</h1>\n    <p>Levés topographiques et relevés de bâtiments, cadastre foncier, appui et suivi de chantiers.</p>'),
+('<h1>CATETO Topografia</h1>\n    <p>Topographic and measured building surveys, cadastral surveys, construction support and supervision.</p>','<h1>CATETO Topografia</h1>\n    <p>Levés topographiques et relevés de bâtiments, cadastre foncier, appui et suivi de chantiers.</p>'),
 ('>Read what clients say</a>','>Lire les avis de nos clients</a>'),
 ('<div><b>Since 2007</b>based in Tavira, Algarve</div>','<div><b>Depuis 2007</b>entreprise basée à Tavira</div>'),
 ('<div><b>35+ years</b>of experience, since 1990</div>',"<div><b>+35 ans</b>d'expérience, depuis 1990</div>"),
