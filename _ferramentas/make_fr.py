@@ -74,7 +74,6 @@ P=[
 ('<h3>Experience</h3><p>More than 35 years in the field, on public and private works of every size. We put that experience to work on every project.</p>','<h3>Expérience</h3><p>Plus de 35 ans sur le terrain, sur des chantiers publics et privés de toutes tailles. Nous mettons cette expérience au service de chaque projet.</p>'),
 ('<h3>Speed and quality</h3><p>We respond quickly and meet deadlines, without compromising the quality of what we deliver.</p>','<h3>Rapidité et qualité</h3><p>Nous répondons vite et respectons les délais, sans renoncer à la qualité de ce que nous livrons.</p>'),
 ('<h3>Accuracy</h3><p>Whatever the size of the job, accuracy is in our DNA, from the field to delivery.</p>','<h3>Rigueur</h3><p>Quelle que soit la taille du travail, la rigueur fait partie de notre ADN, du terrain à la livraison.</p>'),
-('Your satisfaction is our priority.','Votre satisfaction est notre priorité.'),
 ('<h2>TOPVIEW: one program for both GPS and total station.</h2>','<h2>TOPVIEW : un seul logiciel pour le GPS et la station totale.</h2>'),
 ('Field survey software for Windows and Android, compatible with most GPS receivers and total stations and with the most widely used surveying programs on PC.','Logiciel de levé pour Windows et Android, compatible avec la plupart des récepteurs GPS et stations totales et avec les logiciels de topographie les plus utilisés sur PC.'),
 ('<li>Free PC licence to prepare and post-process data</li>','<li>Licence PC gratuite pour préparer et post-traiter les données</li>'),

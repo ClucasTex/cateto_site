@@ -88,7 +88,6 @@ R('<h3>Rapidez e qualidade</h3><p>Respondemos depressa e cumprimos os prazos, se
 R('<h3>Rigor</h3><p>Seja grande ou pequeno o trabalho, o rigor faz parte do nosso ADN, do campo à entrega.</p>','<h3>Accuracy</h3><p>Whatever the size of the job, accuracy is in our DNA, from the field to delivery.</p>')
 R('src="assets/logo-cateto.png"','src="../assets/logo-cateto.png"')
 R('src="assets/logo-cateto-escuro.png"','src="../assets/logo-cateto-escuro.png"')
-R('<blockquote>A sua satisfação é a nossa preocupação.<cite>','<blockquote>Your satisfaction is our priority.<cite>')
 # topview
 R('<h2>TOPVIEW: um só programa para o GPS e para a estação total.</h2>','<h2>TOPVIEW: one program for both GPS and total station.</h2>')
 R('<p class="lead" style="margin-top:12px">Software de levantamento para Windows e Android, compatível com a maioria dos recetores GPS e estações totais e com os programas de topografia mais usados em PC.</p>','<p class="lead" style="margin-top:12px">Field survey software for Windows and Android, compatible with most GPS receivers and total stations and with the most widely used surveying programs on PC.</p>')
