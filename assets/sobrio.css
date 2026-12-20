@@ -141,5 +141,3 @@ footer .lre{border-color:#5E605A;font-weight:600}
 .facts > .wrap{padding:0 var(--pad)}
 @media (max-width:720px){.facts div+div{border-left:0}}
 
-/* logótipo em linha: na sóbria o nome aparece no cabeçalho a partir de 601px */
-@media (min-width:601px){.top .ll-sep,.top .ll-nome{display:block!important}}

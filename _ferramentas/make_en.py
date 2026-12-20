@@ -87,7 +87,6 @@ R('<h3>Experiência</h3><p>Mais de 35 anos no terreno, em obras públicas e priv
 R('<h3>Rapidez e qualidade</h3><p>Respondemos depressa e cumprimos os prazos, sem abdicar da qualidade daquilo que entregamos.</p>','<h3>Speed and quality</h3><p>We respond quickly and meet deadlines, without compromising the quality of what we deliver.</p>')
 R('<h3>Rigor</h3><p>Seja grande ou pequeno o trabalho, o rigor faz parte do nosso ADN, do campo à entrega.</p>','<h3>Accuracy</h3><p>Whatever the size of the job, accuracy is in our DNA, from the field to delivery.</p>')
 R('src="assets/logo-cateto-palavra.png"','src="../assets/logo-cateto-palavra.png"',2)
-R('src="assets/logo-cateto-nome-escuro.png"','src="../assets/logo-cateto-nome-escuro.png"')
 R('src="assets/logo-cateto-nome-claro.png"','src="../assets/logo-cateto-nome-claro.png"')
 # topview
 R('<h2>TOPVIEW: um só programa para o GPS e para a estação total.</h2>','<h2>TOPVIEW: one program for both GPS and total station.</h2>')
