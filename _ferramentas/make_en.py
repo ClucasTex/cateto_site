@@ -86,8 +86,9 @@ R('<p class="lead">Fundada em 2007 em Tavira, a CATETO presta serviços de topog
 R('<h3>Experiência</h3><p>Mais de 35 anos no terreno, em obras públicas e privadas de todas as dimensões. Pomos essa experiência ao serviço de cada projeto.</p>','<h3>Experience</h3><p>More than 35 years in the field, on public and private works of every size. We put that experience to work on every project.</p>')
 R('<h3>Rapidez e qualidade</h3><p>Respondemos depressa e cumprimos os prazos, sem abdicar da qualidade daquilo que entregamos.</p>','<h3>Speed and quality</h3><p>We respond quickly and meet deadlines, without compromising the quality of what we deliver.</p>')
 R('<h3>Rigor</h3><p>Seja grande ou pequeno o trabalho, o rigor faz parte do nosso ADN, do campo à entrega.</p>','<h3>Accuracy</h3><p>Whatever the size of the job, accuracy is in our DNA, from the field to delivery.</p>')
-R('src="assets/logo-cateto.png"','src="../assets/logo-cateto.png"')
-R('src="assets/logo-cateto-escuro.png"','src="../assets/logo-cateto-escuro.png"')
+R('src="assets/logo-cateto-palavra.png"','src="../assets/logo-cateto-palavra.png"',2)
+R('src="assets/logo-cateto-nome-escuro.png"','src="../assets/logo-cateto-nome-escuro.png"')
+R('src="assets/logo-cateto-nome-claro.png"','src="../assets/logo-cateto-nome-claro.png"')
 # topview
 R('<h2>TOPVIEW: um só programa para o GPS e para a estação total.</h2>','<h2>TOPVIEW: one program for both GPS and total station.</h2>')
 R('<p class="lead" style="margin-top:12px">Software de levantamento para Windows e Android, compatível com a maioria dos recetores GPS e estações totais e com os programas de topografia mais usados em PC.</p>','<p class="lead" style="margin-top:12px">Field survey software for Windows and Android, compatible with most GPS receivers and total stations and with the most widely used surveying programs on PC.</p>')
