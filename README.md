@@ -48,3 +48,7 @@ A mudança de DNS pode levar algumas horas a propagar.
 ## Versões em inglês e francês
 
 A versão inglesa está em `en/` (`index.html`, `privacy.html`) e a francesa em `fr/` (`index.html`, `confidentialite.html`). O seletor PT/EN/FR no canto superior direito muda de língua, e as páginas têm `hreflang` para o Google, já com os endereços finais em www.cateto.pt. Qualquer alteração de texto na página portuguesa tem de ser feita também em `en/index.html` e `fr/index.html`. Os comentários e os formulários usam os mesmos ficheiros em `assets/`; os pedidos chegam com "[EN]" ou "[FR]" no assunto. As traduções dos comentários estão em `TRAD`, em `assets/comentarios.js`.
+
+### Resposta automática aos pedidos de orçamento
+
+É enviada pelo Gmail da CATETO, não pelo site. O programa está em `_ferramentas/resposta-automatica.gs` e corre em script.google.com, na conta do Gmail que recebe os pedidos. Lê os emails do FormSubmit pelo assunto ("Pedido de orçamento", com `[EN]` ou `[FR]` para a língua) e pelo campo `Email`, por isso não mude esses nomes sem atualizar o programa.
