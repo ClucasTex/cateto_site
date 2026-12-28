@@ -719,7 +719,6 @@ footer .lre{display:inline-block;border:1px solid #E8E6D6;border-radius:4px;padd
 
   // formulário de orçamento → email (FormSubmit)
   var orc=document.getElementById('orc'), out=document.getElementById('f-out');
-  var RESPOSTA='Recebemos o seu pedido de orçamento, obrigado pelo contacto. Vamos analisá-lo e respondemos em breve. Se tiver plantas, cadernetas prediais ou fotografias do local, envie-as para ct@cateto.pt, porque nos ajudam a preparar um valor mais rigoroso. O nosso horário é de segunda a sexta-feira, das 8h às 18h. CATETO Topografia, Tavira, telefone 962 604 606.';
   function texto(f){return 'Pedido de orçamento, CATETO\nNome: '+f.nome.value+(f.tel.value?'\nTelefone: '+f.tel.value:'')+(f.email.value?'\nEmail: '+f.email.value:'')+(f.loc.value?'\nLocalidade: '+f.loc.value:'')+'\nServiço: '+f.serv.value+(f.msg.value?'\n\n'+f.msg.value:'')}
   function mailUrl(){return 'mailto:ct@cateto.pt?subject='+encodeURIComponent('Pedido de orçamento')+'&body='+encodeURIComponent(texto(orc))}
   orc.addEventListener('submit',function(e){
@@ -731,30 +730,16 @@ footer .lre{display:inline-block;border:1px solid #E8E6D6;border-radius:4px;padd
     if(f.email.value&&!f.email.checkValidity()){out.textContent='O email não parece estar correto.';f.email.focus();return}
     var btn=f.querySelector('button[type=submit]'); btn.disabled=true;
     out.className='form-msg'; out.textContent='A enviar…';
-    var assunto='Pedido de orçamento: '+f.serv.value+(f.loc.value?' em '+f.loc.value:''), campos={
+    catetoEnviar('Pedido de orçamento: '+f.serv.value+(f.loc.value?' em '+f.loc.value:''),{
       Nome:f.nome.value.trim(), Telefone:f.tel.value.trim(), Email:f.email.value.trim(),
       Localidade:f.loc.value.trim(), 'Serviço':f.serv.value, 'Descrição':f.msg.value.trim()
-    };
-    // com email, o cliente recebe uma resposta automática (obriga a passar pela página do FormSubmit)
-    if(campos.Email){
-      out.textContent='A seguir, confirme que não é um robô para concluir o envio…';
-      catetoEnviarComResposta(assunto,campos,RESPOSTA); return;
-    }
-    catetoEnviar(assunto,campos).then(function(){
+    }).then(function(){
       f.reset(); out.textContent='Obrigado! Recebemos o seu pedido e respondemos em breve.';
     }).catch(function(){
       out.className='form-msg err';
       out.innerHTML='Não foi possível enviar. <a href="'+mailUrl()+'">Envie o pedido por email</a> para ct@cateto.pt.';
     }).then(function(){btn.disabled=false});
   });
-  // de volta da página do FormSubmit
-  window.addEventListener('pageshow',function(e){if(e.persisted){orc.querySelector('button[type=submit]').disabled=false;out.textContent=''}});
-  if(/[?&]pedido=enviado(&|$)/.test(location.search)){
-    out.textContent='Obrigado! Recebemos o seu pedido e enviámos-lhe um email de confirmação.';
-    history.replaceState(null,'',location.pathname);
-    history.scrollRestoration='manual';
-    window.addEventListener('load',function(){out.scrollIntoView({block:'center',behavior:'instant'})});
-  }
 })();
 </script>
 </body>
