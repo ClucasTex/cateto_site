@@ -12,7 +12,7 @@ var RESPOSTAS = {
     texto: [
       'Olá,',
       'Recebemos o seu pedido de orçamento, obrigado pelo contacto. Vamos analisá-lo e respondemos em breve.',
-      'Se tiver plantas, cadernetas prediais ou fotografias do local, pode enviá-las em resposta a este email. Ajudam-nos a preparar um valor mais rigoroso.',
+      'Para prepararmos um valor mais rigoroso, envie-nos em resposta a este email o pin de localização do terreno ou imóvel (por exemplo, a ligação do Google Maps) e, se tiver, plantas, cadernetas prediais ou fotografias do local.',
       'O nosso horário é de segunda a sexta-feira, das 8h às 18h.',
       'Com os melhores cumprimentos'
     ]
@@ -22,7 +22,7 @@ var RESPOSTAS = {
     texto: [
       'Hello,',
       'We have received your quote request, thank you for getting in touch. We will review it and reply shortly.',
-      'If you have plans, land registry documents or photos of the site, please send them in reply to this email. They help us prepare a more accurate price.',
+      'To help us prepare a more accurate price, please reply to this email with a location pin for the land or property (a Google Maps link, for example) and, if you have them, plans, land registry documents or photos of the site.',
       'Our office hours are Monday to Friday, 8 am to 6 pm (Portugal time).',
       'Best regards'
     ]
@@ -32,7 +32,7 @@ var RESPOSTAS = {
     texto: [
       'Bonjour,',
       'Nous avons bien reçu votre demande de devis, merci pour votre message. Nous allons l’étudier et vous répondrons rapidement.',
-      'Si vous disposez de plans, de documents cadastraux ou de photos du terrain, vous pouvez nous les envoyer en réponse à ce message. Ils nous aident à établir un prix plus précis.',
+      'Pour nous aider à établir un prix plus précis, envoyez-nous en réponse à ce message la position du terrain ou du bâtiment (par exemple, un lien Google Maps) et, si vous en disposez, des plans, des documents cadastraux ou des photos du site.',
       'Nos horaires : du lundi au vendredi, de 8 h à 18 h (heure du Portugal).',
       'Meilleures salutations'
     ]
