@@ -48,3 +48,7 @@ A mudança de DNS pode levar algumas horas a propagar.
 ## Versões em inglês e francês
 
 A versão inglesa está em `en/` (`index.html`, `privacy.html`) e a francesa em `fr/` (`index.html`, `confidentialite.html`). O seletor PT/EN/FR no canto superior direito muda de língua, e as páginas têm `hreflang` para o Google, já com os endereços finais em www.cateto.pt. Qualquer alteração de texto na página portuguesa tem de ser feita também em `en/index.html` e `fr/index.html`. Os comentários e os formulários usam os mesmos ficheiros em `assets/`; os pedidos chegam com "[EN]" ou "[FR]" no assunto. As traduções dos comentários estão em `TRAD`, em `assets/comentarios.js`.
+
+### Resposta automática aos pedidos de orçamento
+
+Quando o cliente indica email, o pedido segue por envio normal (`catetoEnviarComResposta` em `assets/enviar.js`), porque o FormSubmit só manda a resposta automática fora do AJAX e com reCAPTCHA. O cliente confirma que não é um robô na página do FormSubmit e volta ao site. Pedidos só com telefone e comentários continuam por AJAX. O texto está em `RESPOSTA`, no `index.html`, com as traduções em `_ferramentas/`.
