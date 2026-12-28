@@ -724,6 +724,7 @@ footer .lre{display:inline-block;border:1px solid #E8E6D6;border-radius:4px;padd
 
   // formulário de orçamento → email (FormSubmit)
   var orc=document.getElementById('orc'), out=document.getElementById('f-out');
+  var envio=0;
   function texto(f){return 'Demande de devis, CATETO\nNom : '+f.nome.value+(f.tel.value?'\nTéléphone : '+f.tel.value:'')+(f.email.value?'\nEmail: '+f.email.value:'')+(f.loc.value?'\nLieu : '+f.loc.value:'')+'\nPrestation : '+f.serv.value+(f.msg.value?'\n\n'+f.msg.value:'')}
   function mailUrl(){return 'mailto:ct@cateto.pt?subject='+encodeURIComponent('Demande de devis')+'&body='+encodeURIComponent(texto(orc))}
   orc.addEventListener('submit',function(e){
@@ -733,17 +734,19 @@ footer .lre{display:inline-block;border:1px solid #E8E6D6;border-radius:4px;padd
     if(!f.nome.value.trim()){out.textContent='Indiquez votre nom pour que nous puissions vous répondre.';f.nome.focus();return}
     if(!f.tel.value.trim()&&!f.email.value.trim()){out.textContent='Indiquez un téléphone ou une adresse e-mail.';f.tel.focus();return}
     if(f.email.value&&!f.email.checkValidity()){out.textContent='Cette adresse e-mail ne semble pas correcte.';f.email.focus();return}
-    var btn=f.querySelector('button[type=submit]'); btn.disabled=true;
-    out.className='form-msg'; out.textContent='Envoi en cours…';
+    // o FormSubmit pode demorar cerca de um minuto a responder: o cliente não fica à espera
+    var btn=f.querySelector('button[type=submit]'), porEmail=mailUrl(), n=++envio; btn.disabled=true;
+    out.className='form-msg'; out.textContent='Merci ! Votre demande est en cours d’envoi. Vous pouvez continuer à consulter le site.';
     catetoEnviar('[FR] Pedido de orçamento: '+f.serv.value+(f.loc.value?' em '+f.loc.value:''),{
       Nome:f.nome.value.trim(), Telefone:f.tel.value.trim(), Email:f.email.value.trim(),
       Localidade:f.loc.value.trim(), 'Serviço':f.serv.value, 'Descrição':f.msg.value.trim()
     }).then(function(){
-      f.reset(); out.textContent='Merci ! Nous avons bien reçu votre demande et vous répondrons rapidement.';
+      if(n===envio) out.textContent='Merci ! Nous avons bien reçu votre demande et vous répondrons rapidement.';
     }).catch(function(){
       out.className='form-msg err';
-      out.innerHTML='Échec de l’envoi. <a href="'+mailUrl()+'">Envoyez votre demande par e-mail</a> à ct@cateto.pt.';
-    }).then(function(){btn.disabled=false});
+      out.innerHTML='Échec de l’envoi. <a href="'+porEmail+'">Envoyez votre demande par e-mail</a> à ct@cateto.pt.';
+    });
+    f.reset(); setTimeout(function(){btn.disabled=false},3000);
   });
 })();
 </script>
