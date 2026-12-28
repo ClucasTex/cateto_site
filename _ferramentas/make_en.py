@@ -22,6 +22,9 @@ R('<link rel="icon" href="assets/favicon.ico" sizes="any">\n<link rel="icon" hre
 R('url(assets/foto-campo.jpg) 50% 20%','url(../assets/foto-campo.jpg) 50% 20%')
 R('rgba(47,45,14,.9)),url(assets/foto-campo.jpg)','rgba(47,45,14,.9)),url(../assets/foto-campo.jpg)')
 R('<link rel="stylesheet" href="assets/vendor/pannellum.css">','<link rel="stylesheet" href="../assets/vendor/pannellum.css">')
+R('<link rel="stylesheet" href="assets/sobrio.css">','<link rel="stylesheet" href="../assets/sobrio.css">')
+R('poster="assets/timelapse.jpg"','poster="../assets/timelapse.jpg"')
+R('data-src="assets/timelapse.mp4"','data-src="../assets/timelapse.mp4"')
 # header
 R('aria-label="CATETO Topografia, início"','aria-label="CATETO Topografia, home"')
 R('aria-label="Abrir menu"','aria-label="Open menu"')
