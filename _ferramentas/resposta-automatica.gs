@@ -12,7 +12,7 @@ var RESPOSTAS = {
     texto: [
       'Olá,',
       'Recebemos o seu pedido de orçamento, obrigado pelo contacto. Vamos analisá-lo e respondemos em breve.',
-      'Para prepararmos um valor mais rigoroso, envie-nos em resposta a este email o objetivo do levantamento (por exemplo, licenciamento, compra e venda, partilhas ou obra), o pin de localização do terreno ou imóvel (por exemplo, a ligação do Google Maps) e, se tiver, plantas, cadernetas prediais ou fotografias do local.',
+      'Para prepararmos um valor mais rigoroso, envie-nos em resposta a este email o objetivo do levantamento (por exemplo, projeto, licenciamento, compra e venda, partilhas ou obra), o pin de localização do terreno ou imóvel (por exemplo, a ligação do Google Maps) e, se tiver, plantas, cadernetas prediais ou fotografias do local.',
       'O nosso horário é de segunda a sexta-feira, das 8h às 18h.',
       'Com os melhores cumprimentos'
     ]
@@ -22,7 +22,7 @@ var RESPOSTAS = {
     texto: [
       'Hello,',
       'We have received your quote request, thank you for getting in touch. We will review it and reply shortly.',
-      'To help us prepare a more accurate price, please reply to this email with the purpose of the survey (for example, planning permission, sale or purchase, division of property or construction), a location pin for the land or property (a Google Maps link, for example) and, if you have them, plans, land registry documents or photos of the site.',
+      'To help us prepare a more accurate price, please reply to this email with the purpose of the survey (for example, a design project, planning permission, sale or purchase, division of property or construction), a location pin for the land or property (a Google Maps link, for example) and, if you have them, plans, land registry documents or photos of the site.',
       'Our office hours are Monday to Friday, 8 am to 6 pm (Portugal time).',
       'Best regards'
     ]
@@ -32,7 +32,7 @@ var RESPOSTAS = {
     texto: [
       'Bonjour,',
       'Nous avons bien reçu votre demande de devis, merci pour votre message. Nous allons l’étudier et vous répondrons rapidement.',
-      'Pour nous aider à établir un prix plus précis, envoyez-nous en réponse à ce message l’objectif du levé (par exemple, permis de construire, achat ou vente, partage ou travaux), la position du terrain ou du bâtiment (par exemple, un lien Google Maps) et, si vous en disposez, des plans, des documents cadastraux ou des photos du site.',
+      'Pour nous aider à établir un prix plus précis, envoyez-nous en réponse à ce message l’objectif du levé (par exemple, projet, permis de construire, achat ou vente, partage ou travaux), la position du terrain ou du bâtiment (par exemple, un lien Google Maps) et, si vous en disposez, des plans, des documents cadastraux ou des photos du site.',
       'Nos horaires : du lundi au vendredi, de 8 h à 18 h (heure du Portugal).',
       'Meilleures salutations'
     ]
