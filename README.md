@@ -51,4 +51,4 @@ A versão inglesa está em `en/` (`index.html`, `privacy.html`) e a francesa em 
 
 ### Resposta automática aos pedidos de orçamento
 
-É enviada pelo Gmail da CATETO, não pelo site. O programa está em `_ferramentas/resposta-automatica.gs` e corre em script.google.com, na conta do Gmail que recebe os pedidos. Lê os emails do FormSubmit pelo assunto ("Pedido de orçamento", com `[EN]` ou `[FR]` para a língua) e pelo campo `Email`, por isso não mude esses nomes sem atualizar o programa.
+É enviada pelo Gmail da CATETO, não pelo site. O mesmo programa pode receber os pedidos diretamente do site: publicado como aplicação Web, o seu endereço vai para `GOOGLE` em `assets/config.js` e o FormSubmit passa a reserva. O programa está em `_ferramentas/resposta-automatica.gs` e corre em script.google.com, na conta do Gmail que recebe os pedidos. Lê os emails do FormSubmit pelo assunto ("Pedido de orçamento", com `[EN]` ou `[FR]` para a língua) e pelo campo `Email`, por isso não mude esses nomes sem atualizar o programa.

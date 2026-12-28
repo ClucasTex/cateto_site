@@ -1,10 +1,13 @@
-// CATETO: resposta automática aos pedidos de orçamento do site, enviada a partir deste Gmail.
+// CATETO: recebe os pedidos do site, entrega-os neste Gmail e manda a resposta automática ao cliente.
+// Recebe de duas formas: diretamente do site (doPost, depois de implementado como aplicação Web)
+// e, como reserva, através dos emails do FormSubmit (responderPedidos, de 5 em 5 minutos).
 // Instalar: escolher a função "instalar" e carregar em Executar (uma só vez).
 // Parar: escolher a função "desligar" e carregar em Executar.
 
 var NOME = 'CATETO Topografia';
 var MINUTOS = 5;          // de quantos em quantos minutos verifica (1, 5, 10, 15 ou 30)
-var MAXIMO_POR_DIA = 40;  // travão, para o caso de alguém abusar do formulário
+var MAXIMO_POR_DIA = 40;  // respostas automáticas: travão, para o caso de alguém abusar do formulário
+var MAXIMO_PEDIDOS = 50;  // pedidos recebidos diretamente por dia (o Gmail só deixa enviar 100 emails por dia)
 
 var RESPOSTAS = {
   PT: {
@@ -66,9 +69,6 @@ function responderPedidos() {
     var p = PropertiesService.getScriptProperties();
     var inicio = Number(p.getProperty('inicio') || Date.now());
     var vistos = JSON.parse(p.getProperty('vistos') || '[]');
-    var hoje = Utilities.formatDate(new Date(), 'Europe/Lisbon', 'yyyy-MM-dd');
-    var dia = JSON.parse(p.getProperty('dia') || '{}');
-    if (dia.data !== hoje) dia = { data: hoje, enviados: [] };
 
     var conversas = GmailApp.search('from:submissions@formsubmit.co subject:orçamento newer_than:2d in:anywhere', 0, 50);
     conversas.forEach(function (c) {
@@ -80,17 +80,10 @@ function responderPedidos() {
         if (!/^(\[(EN|FR)\] )?Pedido de orçamento/.test(assunto)) return;
 
         var email = emailDoCliente(m.getBody());
-        var responder = email && dia.enviados.indexOf(email) < 0 && dia.enviados.length < MAXIMO_POR_DIA;
-        // regista antes de enviar, para nunca responder duas vezes ao mesmo pedido
+        // regista antes de responder, para nunca responder duas vezes ao mesmo pedido
         vistos.push(id);
-        if (responder) dia.enviados.push(email);
         p.setProperty('vistos', JSON.stringify(vistos.slice(-200)));
-        p.setProperty('dia', JSON.stringify(dia));
-        if (!responder) return;
-
-        var lingua = (assunto.match(/^\[(EN|FR)\]/) || [])[1] || 'PT';
-        try { enviar(email, lingua); }
-        catch (e) { console.error('Não foi possível responder ao pedido ' + id + ': ' + e); }
+        responderAoCliente(p, email, assunto);
       });
     });
   } finally {
@@ -98,11 +91,91 @@ function responderPedidos() {
   }
 }
 
+// Contas do dia: a quem já se respondeu e quantos pedidos entraram diretamente.
+function contasDoDia(p) {
+  var hoje = Utilities.formatDate(new Date(), 'Europe/Lisbon', 'yyyy-MM-dd');
+  var dia = JSON.parse(p.getProperty('dia') || '{}');
+  return dia.data === hoje ? dia : { data: hoje, enviados: [], pedidos: 0 };
+}
+
+// Uma resposta por cliente e por dia, na língua indicada no assunto.
+function responderAoCliente(p, email, assunto) {
+  var dia = contasDoDia(p);
+  if (!email || dia.enviados.indexOf(email) >= 0 || dia.enviados.length >= MAXIMO_POR_DIA) return;
+  dia.enviados.push(email);
+  p.setProperty('dia', JSON.stringify(dia));
+  var lingua = (assunto.match(/^\[(EN|FR)\]/) || [])[1] || 'PT';
+  try { enviar(email, lingua); }
+  catch (e) { console.error('Não foi possível mandar a resposta automática: ' + e); }
+}
+
+// Pedidos e comentários enviados diretamente pelo site.
+function doPost(e) {
+  var trinco = LockService.getScriptLock();
+  try {
+    trinco.waitLock(20000);
+    var dados = JSON.parse(e.postData.contents);
+    var assunto = String(dados.assunto || '').replace(/\s+/g, ' ').trim().slice(0, 200);
+    if (!/^(\[(EN|FR)\] )?(Pedido de orçamento|Comentário para o site)/.test(assunto)) throw new Error('assunto');
+    var campos = Object.keys(dados.campos || {}).slice(0, 10).map(function (k) {
+      return [k.slice(0, 40), String(dados.campos[k]).trim().slice(0, 8000)];
+    }).filter(function (c) { return c[1]; });
+    if (!campos.length) throw new Error('sem dados');
+
+    var p = PropertiesService.getScriptProperties();
+    var dia = contasDoDia(p);
+    if ((dia.pedidos || 0) >= MAXIMO_PEDIDOS) throw new Error('limite diário');
+    dia.pedidos = (dia.pedidos || 0) + 1;
+    p.setProperty('dia', JSON.stringify(dia));
+
+    var email = emailValido((dados.campos || {}).Email);
+    entregar(assunto, campos, email);
+    if (/Pedido de orçamento/.test(assunto)) responderAoCliente(p, email, assunto);
+    return json({ success: 'true' });
+  } catch (erro) {
+    console.error('Pedido do site não entregue: ' + erro);
+    return json({ success: 'false' });
+  } finally {
+    trinco.releaseLock();
+  }
+}
+
+// Abrir o endereço da aplicação no navegador mostra esta frase, para confirmar que está ligada.
+function doGet() {
+  return ContentService.createTextOutput('CATETO: a receber pedidos do site.');
+}
+
+function json(o) {
+  return ContentService.createTextOutput(JSON.stringify(o)).setMimeType(ContentService.MimeType.JSON);
+}
+
+// Põe o pedido na caixa de entrada deste Gmail, por ler. Responder ao email responde ao cliente.
+function entregar(assunto, campos, email) {
+  var html = '<table style="font-family:Arial,Helvetica,sans-serif;font-size:14px;border-collapse:collapse">' +
+    campos.map(function (c) {
+      return '<tr><td style="border:1px solid #ddd;padding:8px;vertical-align:top"><b>' + escapar(c[0]) +
+        '</b></td><td style="border:1px solid #ddd;padding:8px;white-space:pre-wrap">' + escapar(c[1]) + '</td></tr>';
+    }).join('') + '</table>';
+  var opcoes = { name: 'Site CATETO', htmlBody: html };
+  if (email) opcoes.replyTo = email;
+  var texto = campos.map(function (c) { return c[0] + ': ' + c[1]; }).join('\n');
+  var m = GmailApp.createDraft(Session.getEffectiveUser().getEmail(), assunto, texto, opcoes).send();
+  try { m.markUnread(); } catch (e) { console.warn('Pedido entregue, mas não ficou por ler: ' + e); }
+}
+
+function escapar(t) {
+  return t.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+}
+
 // Lê o campo "Email" da tabela que o FormSubmit envia.
 function emailDoCliente(html) {
   var m = html.match(/<strong>\s*email\s*<\/strong>\s*<\/td>\s*<td[^>]*>\s*(?:<pre[^>]*>)?([^<]*)/i);
   if (!m) return '';
-  var email = m[1].replace(/&#0?39;/g, "'").replace(/&amp;/g, '&').trim().toLowerCase();
+  return emailValido(m[1].replace(/&#0?39;/g, "'").replace(/&amp;/g, '&'));
+}
+
+function emailValido(texto) {
+  var email = String(texto || '').trim().toLowerCase();
   if (!/^[a-z0-9._%+'&-]+@[a-z0-9-]+(\.[a-z0-9-]+)+$/.test(email) || email.length > 120) return '';
   return /@formsubmit\.co$/.test(email) ? '' : email;
 }
