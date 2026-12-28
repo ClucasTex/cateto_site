@@ -7,7 +7,7 @@ window.CATETO = {
 
   // Endereço da aplicação Web da conta Google da CATETO (termina em /exec), que recebe os pedidos diretamente.
   // Deixe "" para usar só o FormSubmit.
-  GOOGLE: "",
+  GOOGLE: "https://script.google.com/macros/s/AKfycbxl7zD_IL5OjZw7Z3HXdzMs3asiIEcMWzpVQqZcroE4Ip52lg4HW7aSORjjYBSdY-ZB/exec",
 
   // Tour virtual (pasta do Panotour com o ficheiro fundo.html) que roda no fundo da secção CATETO360.
   // Deixe "" para usar só a panorâmica abaixo.
