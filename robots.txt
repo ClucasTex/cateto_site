@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /sobria/
+
+Sitemap: https://www.cateto.pt/sitemap.xml
