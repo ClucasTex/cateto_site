@@ -25,6 +25,7 @@ R('<link rel="stylesheet" href="assets/vendor/pannellum.css">','<link rel="style
 R('<link rel="stylesheet" href="assets/sobrio.css">','<link rel="stylesheet" href="../assets/sobrio.css">')
 R('poster="assets/timelapse.jpg"','poster="../assets/timelapse.jpg"')
 R('data-src="assets/timelapse.mp4"','data-src="../assets/timelapse.mp4"')
+R('<link rel="canonical" href="https://www.cateto.pt/">\n<meta property="og:url" content="https://www.cateto.pt/">','<link rel="canonical" href="https://www.cateto.pt/en/">\n<meta property="og:url" content="https://www.cateto.pt/en/">')
 # header
 R('aria-label="CATETO Topografia, início"','aria-label="CATETO Topografia, home"')
 R('aria-label="Abrir menu"','aria-label="Open menu"')

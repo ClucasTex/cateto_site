@@ -14,6 +14,7 @@ P=[
 ('Land surveys, construction support and supervision, measured building surveys and 360° virtual tours in the Algarve.','Levés topographiques, appui et suivi de chantiers, relevés de bâtiments et visites virtuelles 360° en Algarve.'),
 ('<meta property="og:locale" content="en_GB">','<meta property="og:locale" content="fr_FR">'),
 ('"description": "Land and topographic surveys, construction setting-out and supervision, GPS work, measured building surveys and 360° virtual tours in the Algarve.",','"description": "Levés topographiques, implantation et suivi de chantiers, travaux GPS, relevés de bâtiments et visites virtuelles 360° en Algarve.",'),
+('<link rel="canonical" href="https://www.cateto.pt/en/">\n<meta property="og:url" content="https://www.cateto.pt/en/">','<link rel="canonical" href="https://www.cateto.pt/fr/">\n<meta property="og:url" content="https://www.cateto.pt/fr/">'),
 ('"url": "https://www.cateto.pt/en/",','"url": "https://www.cateto.pt/fr/",'),
 ('["Topographic surveys", "Cadastral surveys", "Construction supervision", "Setting-out", "Measured building surveys", "360° virtual tours"]','["Levés topographiques", "Cadastre foncier", "Suivi de chantier", "Implantation", "Relevés de bâtiments", "Visites virtuelles 360°"]'),
 ('aria-label="CATETO Topografia, home"','aria-label="CATETO Topografia, accueil"'),
