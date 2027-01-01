@@ -63,7 +63,7 @@ R('<li><h3>Campo</h3><p>Deslocamo-nos ao local e fazemos o levantamento de tudo 
 R('<li><h3>Gabinete</h3><p>Tratamos os dados, desenhamos as peças e elaboramos os cálculos necessários.</p></li>','<li><h3>Office</h3><p>We process the data, prepare the drawings and carry out the necessary calculations.</p></li>')
 R('<li><h3>Entrega</h3><p>Receba as peças desenhadas e escritas, prontas para o projeto ou para a obra.</p></li>','<li><h3>Delivery</h3><p>You receive the drawings and reports, ready for the design team or the building site.</p></li>')
 # reviews
-R('<h2>O que dizem os clientes</h2><p class="lead">Clientes em Portugal e no estrangeiro escrevem sobre o nosso trabalho, em português, inglês e francês.</p>','<h2>What our clients say</h2><p class="lead">Clients in Portugal and abroad write about our work, in English, Portuguese and French.</p>')
+R('<h2>O que dizem os nossos clientes</h2><p class="lead">Clientes de todo o mundo dão feedback sobre o nosso trabalho.</p>','<h2>What our clients say</h2><p class="lead">Clients from all over the world give feedback on our work.</p>')
 R('<figcaption>José P. Vieira, Project Manager na Martifer Solar</figcaption>','<figcaption>José P. Vieira, Project Manager at Martifer Solar</figcaption>')
 R('id="rv-more">Ver todos os comentários</button>','id="rv-more">See all reviews</button>')
 R('aria-controls="cform">Deixar um comentário</button>','aria-controls="cform">Leave a review</button>')
