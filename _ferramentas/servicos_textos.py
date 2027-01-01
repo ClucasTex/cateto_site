@@ -1,0 +1,86 @@
+ZONA='A CATETO está sediada em Tavira e trabalha em todo o Algarve: Vila Real de Santo António, Castro Marim, Alcoutim, Tavira, Olhão, São Brás de Alportel, Faro, Loulé e restantes concelhos.'
+PAGINAS=[
+{'pasta':'levantamento-topografico-algarve','nome':'Levantamento topográfico',
+ 'titulo':'Levantamento topográfico no Algarve | CATETO, Tavira',
+ 'desc':'Topógrafo em Tavira para levantamentos topográficos em todo o Algarve: projeto de arquitetura, licenciamento, áreas e telas finais. Peça orçamento.',
+ 'h1':'Levantamento topográfico no Algarve',
+ 'lead':'Medimos o seu terreno e entregamos a planta de que o arquiteto, o engenheiro ou a câmara precisam para avançar.',
+ 'seccoes':[
+  ('Para que serve','Um levantamento topográfico mostra o terreno tal como ele é: limites, relevo, construções, muros, caminhos, árvores e infraestruturas visíveis. É a base de trabalho de quem vai projetar, licenciar, construir, comprar ou dividir.'),
+  ('Quando precisa de um',[
+   'Vai construir, ampliar ou legalizar uma casa e o arquiteto pediu a planta do terreno.',
+   'Vai comprar ou vender e quer saber a área e os limites reais.',
+   'As áreas nos documentos não coincidem com o terreno.',
+   'Vai fazer um muro, uma piscina, um acesso ou uma movimentação de terras.',
+   'A obra terminou e são precisas as telas finais.']),
+  ('O que recebe','Uma planta com curvas de nível, cotas, limites e todos os elementos relevantes do terreno, pronta a usar no projeto. Se o trabalho o pedir, juntamos perfis, medições e cálculo de volumes.'),
+  ('Onde trabalhamos',ZONA)],
+ 'citacao':('Trabalhou de forma rápida, fiável e correta. As perguntas foram sempre respondidas.','Sibylle Winter, cliente'),
+ 'perguntas':[
+  ('Quanto custa um levantamento topográfico?','Depende do tamanho do terreno, do relevo, da vegetação e do fim a que se destina. Diga-nos a localização, a área aproximada e o objetivo, e enviamos um orçamento.'),
+  ('O que devo enviar com o pedido?','A localização do terreno e, se os tiver, a caderneta predial, a certidão do registo predial e uma planta ou imagem com os limites assinalados.'),
+  ('Tenho de estar presente?','Convém que alguém nos mostre os limites do terreno. Se estiver fora, combinamos a visita consigo à distância. Falamos português, inglês e francês.')]},
+{'pasta':'cadastro-predial-algarve','nome':'Cadastro predial',
+ 'titulo':'Cadastro predial e áreas de terrenos em Tavira e no Algarve | CATETO',
+ 'desc':'Estremas, áreas e confrontações, retificação de áreas, destaques e divisão de terrenos em Tavira e no Algarve. Peça orçamento à CATETO.',
+ 'h1':'Cadastro predial em Tavira e no Algarve',
+ 'lead':'Definimos limites e áreas com rigor, para que os documentos do seu prédio correspondam ao que existe no terreno.',
+ 'seccoes':[
+  ('O que fazemos',[
+   'Definição e marcação de estremas.',
+   'Medição de áreas e identificação de confrontações.',
+   'Plantas para a retificação de áreas no registo predial e na matriz.',
+   'Plantas para destaques e divisões de prédios.']),
+  ('Quando as áreas não batem certo','É comum a área da caderneta, a da certidão do registo e a do terreno serem três números diferentes, sobretudo em prédios rústicos antigos. A diferença costuma aparecer na pior altura: numa venda, numa partilha ou num pedido à câmara. Medir o terreno é o primeiro passo para a resolver.'),
+  ('Como decorre','Vemos os documentos que tem, vamos ao terreno consigo ou com quem conheça os limites e, sempre que possível, com os vizinhos. Depois entregamos a planta com a área e as confrontações, para apresentar nos serviços competentes.'),
+  ('Onde trabalhamos',ZONA)],
+ 'citacao':('O Carlos ajudou-nos, a mim e à minha mulher, numa questão de estremas com um vizinho. Foi simpático e prestável, e trabalhou de forma eficiente e muito profissional.','David Perkins, cliente (traduzido do inglês)'),
+ 'perguntas':[
+  ('O levantamento corrige a área nos documentos?','Por si só, não. O levantamento dá a medição e a planta. A correção é depois pedida nas Finanças e na Conservatória do Registo Predial.'),
+  ('O que é um destaque?','É a separação de uma parcela de um prédio, sem fazer um loteamento. Só é possível em certas condições, que a câmara confirma. Nós preparamos a planta com a parcela a destacar e a parte que sobra.'),
+  ('E se o vizinho não concordar com os limites?','O levantamento regista o que existe no terreno e o que dizem os documentos, o que ajuda as partes a chegar a acordo. Se não houver acordo, a decisão cabe ao tribunal.')]},
+{'pasta':'topografia-obras-algarve','nome':'Topografia de obra',
+ 'titulo':'Implantação e acompanhamento de obras no Algarve | CATETO',
+ 'desc':'Apoio topográfico a obras no Algarve: implantação, piquetagem, controlo de cotas, volumes, fiscalização e telas finais. CATETO, Tavira.',
+ 'h1':'Implantação e acompanhamento de obras no Algarve',
+ 'lead':'Colocamos a obra no sítio certo e à cota certa, da primeira marcação às telas finais.',
+ 'seccoes':[
+  ('O que fazemos',[
+   'Implantação de edifícios, muros, arruamentos e redes.',
+   'Piquetagem e marcação de eixos e cotas.',
+   'Controlo topográfico durante a obra.',
+   'Cálculo de volumes de escavação e de aterro.',
+   'Fiscalização de obras públicas e privadas.',
+   'Telas finais.']),
+  ('Com quem trabalhamos','Com empresas de construção, gabinetes de projeto, donos de obra e entidades públicas. Temos experiência em grandes empreitadas de energia, costa, urbanização e agricultura, e fazemos com o mesmo cuidado a implantação de uma moradia.'),
+  ('Porque compensa marcar bem','Um erro de implantação descobre-se tarde e corrige-se caro. Marcar e verificar no momento certo evita demolições, atrasos e discussões sobre o que foi executado.'),
+  ('Onde trabalhamos',ZONA)],
+ 'citacao':('Excelente profissionalismo e elevadíssima competência são as imagens de marca e a melhor forma de enquadrar e distinguir a CATETO.','José P. Vieira, Project Manager na Martifer Solar'),
+ 'perguntas':[
+  ('De que precisam para implantar uma obra?','Das peças do projeto em formato digital, de preferência com coordenadas, e de acesso ao terreno limpo.'),
+  ('Fazem só uma deslocação ou acompanham a obra toda?','As duas coisas. Pode pedir uma marcação pontual ou o acompanhamento durante toda a obra.'),
+  ('O que são telas finais?','São os desenhos que mostram a obra como ficou construída, com as alterações feitas em relação ao projeto.')]},
+{'pasta':'levantamento-arquitetonico-algarve','nome':'Levantamento arquitetónico',
+ 'titulo':'Levantamento arquitetónico no Algarve | Plantas de casas | CATETO',
+ 'desc':'Plantas, alçados e cortes de casas e edifícios existentes no Algarve, para reabilitação, legalização ou venda. CATETO, Tavira. Peça orçamento.',
+ 'h1':'Levantamento arquitetónico no Algarve',
+ 'lead':'Medimos a casa ou o edifício existente e desenhamos plantas, alçados e cortes, prontos para o projeto.',
+ 'seccoes':[
+  ('Quando precisa de um',[
+   'Vai recuperar ou ampliar uma casa antiga e não há desenhos.',
+   'Os desenhos que existem não correspondem ao que está construído.',
+   'Precisa de plantas para legalizar, vender ou arrendar.',
+   'O arquiteto precisa de uma base fiável para começar.']),
+  ('O que recebe',[
+   'Plantas de todos os pisos e da cobertura.',
+   'Alçados de todas as fachadas.',
+   'Cortes, com as alturas interiores.',
+   'Se precisar, o levantamento topográfico do terreno à volta, ligado ao da casa.']),
+  ('Com visita virtual, se quiser','Podemos fotografar o edifício em 360° na mesma ocasião. O arquiteto e o dono da obra passam a ver cada divisão no computador ou no telemóvel, sem voltar ao local.'),
+  ('Onde trabalhamos',ZONA)],
+ 'citacao':('O Atelier Cateto fez um trabalho muito profissional, de levantamento de uma propriedade antiga. Gostámos muito e recomendamos!','Marina R. Ramos, cliente'),
+ 'perguntas':[
+  ('Qual é a diferença para um levantamento topográfico?','O topográfico mede o terreno. O arquitetónico mede o edifício, por dentro e por fora. Em muitos projetos são precisos os dois, e podemos fazê-los em conjunto.'),
+  ('A casa tem de estar vazia?','Não. Basta termos acesso a todas as divisões.'),
+  ('Trabalham com o meu arquiteto?','Sim. Podemos falar diretamente com ele para saber o que precisa.')]},
+]
