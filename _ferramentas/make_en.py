@@ -86,9 +86,9 @@ R('rel="noopener">Entrar na área de clientes</a>','rel="noopener">Go to the cli
 # about
 R('<h2>A empresa</h2>','<h2>About us</h2>')
 R('<p class="lead">Fundada no ano de 2007 em Tavira, a CATETO presta serviços de topografia a particulares, gabinetes de projeto, empresas de construção e entidades públicas. A experiência da sua equipa, em especial do sócio-gerente, que integra o setor da topografia desde 1990, é um dos seus principais ativos.</p>','<p class="lead">Founded in Tavira in 2007, CATETO provides land surveying services to private clients, design offices, construction companies and public bodies. The experience of its team, especially of its managing partner, who has worked in the surveying sector since 1990, is one of its main assets.</p>')
-R('<h3>Experiência</h3><p>Mais de 35 anos no terreno, em obras públicas e privadas de todas as dimensões. Pomos essa experiência ao serviço de cada projeto.</p>','<h3>Experience</h3><p>More than 35 years in the field, on public and private works of every size. We put that experience to work on every project.</p>')
-R('<h3>Rapidez e qualidade</h3><p>Respondemos depressa e cumprimos os prazos, sem abdicar da qualidade daquilo que entregamos.</p>','<h3>Speed and quality</h3><p>We respond quickly and meet deadlines, without compromising the quality of what we deliver.</p>')
-R('<h3>Rigor</h3><p>Seja grande ou pequeno o trabalho, o rigor faz parte do nosso ADN, do campo à entrega.</p>','<h3>Accuracy</h3><p>Whatever the size of the job, accuracy is in our DNA, from the field to delivery.</p>')
+R('<h3>Experiência</h3><p>Mais de 35 anos no terreno em obras públicas e privadas de todas as dimensões.</p>','<h3>Experience</h3><p>More than 35 years in the field on public and private works of every size.</p>')
+R('<h3>Eficácia</h3><p>Cumprimos os prazos, assegurando a máxima qualidade dos projetos e resultados que entregamos.</p>','<h3>Effectiveness</h3><p>We meet deadlines while ensuring the highest quality in the projects and results we deliver.</p>')
+R('<h3>Rigor</h3><p>Qualquer que seja o seu projeto, poderá contar com a máxima precisão e capacidade técnicas a todo o momento – do campo à entrega.</p>','<h3>Accuracy</h3><p>Whatever your project, you can count on the highest precision and technical capability at all times – from the field to delivery.</p>')
 R('src="assets/logo-cateto-palavra.png"','src="../assets/logo-cateto-palavra.png"',2)
 R('src="assets/logo-cateto-nome-claro.png"','src="../assets/logo-cateto-nome-claro.png"')
 # topview
