@@ -92,8 +92,8 @@ R('<h3>Rigor</h3><p>Qualquer que seja o seu projeto, poderá contar com a máxim
 R('src="assets/logo-cateto-palavra.png"','src="../assets/logo-cateto-palavra.png"',2)
 R('src="assets/logo-cateto-nome-claro.png"','src="../assets/logo-cateto-nome-claro.png"')
 # topview
-R('<h2>TOPVIEW: um só programa para o GPS e para a estação total.</h2>','<h2>TOPVIEW: one program for both GPS and total station.</h2>')
-R('<p class="lead" style="margin-top:12px">Software de levantamento para Windows e Android, compatível com a maioria dos recetores GPS e estações totais e com os programas de topografia mais usados em PC.</p>','<p class="lead" style="margin-top:12px">Field survey software for Windows and Android, compatible with most GPS receivers and total stations and with the most widely used surveying programs on PC.</p>')
+R('<h2>TopView: um programa único para usar com GPS e Estação Total.</h2>','<h2>TopView: a single program to use with GPS and Total Station.</h2>')
+R('<p class="lead" style="margin-top:12px">Software de levantamento para Windows e Android, compatível com a maioria dos recetores GPS e estações totais, assim como com os programas de topografia mais usados em PC.</p>','<p class="lead" style="margin-top:12px">Field survey software for Windows and Android, compatible with most GPS receivers and total stations, as well as with the most widely used surveying programs on PC.</p>')
 R('<li>Licença PC gratuita para preparar e pós-processar dados</li>','<li>Free PC licence to prepare and post-process data</li>')
 R('<li>Licenças permanentes ou temporárias</li>','<li>Permanent or temporary licences</li>')
 R('<li>20 dias de utilização gratuita para experimentar</li>','<li>20-day free trial</li>')
