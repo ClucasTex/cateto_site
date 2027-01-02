@@ -141,3 +141,11 @@ footer .lre{border-color:#5E605A;font-weight:600}
 .facts > .wrap{padding:0 var(--pad)}
 @media (max-width:720px){.facts div+div{border-left:0}}
 
+/* faixa de factos: ligação para os comentários, texto branco sublinhado com seta (PT, EN e FR) */
+.facts .fact-link{display:block;color:inherit;text-decoration:none;cursor:pointer}
+.facts .fact-link::after{content:"Ver comentários \2192";display:table;margin-top:8px;color:#fff;font-size:14px;font-weight:600;line-height:1.3;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px}
+html[lang^="en"] .facts .fact-link::after{content:"Read reviews \2192"}
+html[lang^="fr"] .facts .fact-link::after{content:"Lire les avis \2192"}
+.facts .fact-link:hover b{text-decoration:none}
+.facts .fact-link:hover::after,.facts .fact-link:focus-visible::after{text-decoration-thickness:2px}
+.facts .fact-link:focus-visible{outline:2px solid #fff;outline-offset:6px}
